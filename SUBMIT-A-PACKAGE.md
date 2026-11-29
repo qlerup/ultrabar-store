@@ -372,6 +372,8 @@ still reviews the removal PR.
 
 Home Assistant panel controls can declare `"feedback": "pulse"` with Studio 0.52.60 or later. Touch-down starts a local visual pulse inside the control, independent of command completion.
 
+Text in pixel-based large and small card layouts accepts an optional `align` of `left`, `center` or `right` starting with Studio 0.52.61.
+
 ## Test before submitting
 
 Studio 0.32+ can install a local package with **Install from folder**. See

@@ -17,6 +17,8 @@ def validate(manifest,parse):
     templates=parse(json.dumps(descriptor).encode())
     if descriptor.get('runtime') == 'android-appwidget-v1' and tuple(map(int, manifest['compatibility']['minStudioVersion'].split('.'))) < (0, 52, 18):
         raise ValueError('Android widget providers require Studio 0.52.18+.')
+    if _panel.requires_card_text_alignment(templates) and tuple(map(int,manifest['compatibility']['minStudioVersion'].split('.'))) < (0,52,61):
+        raise ValueError('Card text alignment requires Studio 0.52.61+.')
     if _panel.requires_press_feedback(templates) and tuple(map(int,manifest['compatibility']['minStudioVersion'].split('.'))) < (0,52,60):
         raise ValueError('Widget press feedback requires Studio 0.52.60+.')
     if _panel.requires_notification_runtime(templates) and tuple(map(int, manifest['compatibility']['minStudioVersion'].split('.'))) < (0, 52, 35):
