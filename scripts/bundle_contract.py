@@ -17,6 +17,8 @@ def validate(manifest,parse):
     templates=parse(json.dumps(descriptor).encode())
     if descriptor.get('runtime') == 'android-appwidget-v1' and tuple(map(int, manifest['compatibility']['minStudioVersion'].split('.'))) < (0, 52, 18):
         raise ValueError('Android widget providers require Studio 0.52.18+.')
+    if _panel.requires_press_feedback(templates) and tuple(map(int,manifest['compatibility']['minStudioVersion'].split('.'))) < (0,52,60):
+        raise ValueError('Widget press feedback requires Studio 0.52.60+.')
     if _panel.requires_notification_runtime(templates) and tuple(map(int, manifest['compatibility']['minStudioVersion'].split('.'))) < (0, 52, 35):
         raise ValueError('Widget notifications and bell sounds require Studio 0.52.35 or newer.')
     if any(preset.get('images') for w in templates for preset in w.get('studio', {}).get('presentation', {}).get('presets', [])) and tuple(map(int, manifest['compatibility']['minStudioVersion'].split('.'))) < (0,52,24):

@@ -370,6 +370,8 @@ workflow with action=restore. Package owners may also propose listing.json=false
 in their own package folder without changing the package version; the maintainer
 still reviews the removal PR.
 
+Home Assistant panel controls can declare `"feedback": "pulse"` with Studio 0.52.60 or later. Touch-down starts a local visual pulse inside the control, independent of command completion.
+
 ## Test before submitting
 
 Studio 0.32+ can install a local package with **Install from folder**. See

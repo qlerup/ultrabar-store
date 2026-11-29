@@ -445,6 +445,9 @@
             "maximum": 1000
           }
         },
+        "feedback": {
+          "enum": ["pulse"]
+        },
         "children": {
           "type": "array",
           "items": {
