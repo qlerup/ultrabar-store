@@ -1,6 +1,6 @@
 {
-    "type":  "corebar-widget",
-    "commit":  "ec964bbfb3bda9e1c495a7a87619b0fafc573d94",
-    "release":  "v1.0.1",
-    "repository":  "qlerup/Home-Assistent-Sync"
+  "type": "corebar-widget",
+  "commit": "fbdcd460e09b7508c85322cd04d927f15fdb9252",
+  "release": "v1.1.0",
+  "repository": "qlerup/Home-Assistent-Sync"
 }
