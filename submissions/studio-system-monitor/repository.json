@@ -1,6 +1,6 @@
 {
   "repository": "qlerup/studio-system-monitor",
-  "commit": "61e7fb8a13446b0b65be4bb05f0593d00a2b3787",
-  "release": "v1.3.1",
+  "commit": "5982cd26098aa0a75d84d19a21b92901659d5216",
+  "release": "v1.3.2",
   "type": "corebar-widget"
 }

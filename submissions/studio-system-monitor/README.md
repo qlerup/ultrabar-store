@@ -1,6 +1,6 @@
 # Studio System Monitor
 
-This release uses Studio 0.52.18 or newer. Install the package in Studio. The
+This release uses Studio 0.52.23 or newer. Install the package in Studio. The
 package supplies its settings panel, including the available choices, colors
 and defaults. Save and Deploy applies each placed card's settings to Core.
 
@@ -10,7 +10,7 @@ CPU shows Windows processor utilization. RAM shows utilization and used/total me
 
 Each block supports its own Show choice, display name, background color, text color and accent color. There are no executable scripts in this package. widget.json is the complete source; Studio's shared native runtime supplies the data collection, renderer and settings.
 
-Requires Studio 0.52.18+, root-enabled ARM32 CB01 and LineOS 1.0.8 or 1.0.9. Keep Studio connected for live metrics; reconnect after Core restarts. No separate APK is installed. Package requests no Android permissions. Studio reads performance counters locally and sends metrics to the selected Core; no file contents are read by these widgets.
+Requires Studio 0.52.23+, root-enabled ARM32 CB01 and LineOS 1.0.8 or 1.0.9. Keep Studio connected for live metrics; reconnect after Core restarts. No separate APK is installed. Package requests no Android permissions. Studio reads performance counters locally and sends metrics to the selected Core; no file contents are read by these widgets.
 
 Validation covered package parsing and editor settings. Both card sizes rendered
 on physical CB01 with LineOS 1.0.9 in a temporary mixed layout. Installing a
