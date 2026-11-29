@@ -3,11 +3,11 @@
   "id": "studio.home-assistant",
   "name": "Home Assistent Sync",
   "description": "See and control selected Home Assistant entities with capability-aware light and cover controls.",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "type": "corebar-widget",
   "license": "MIT",
   "publisher": "qlerup",
-  "source": "https://github.com/qlerup/Home-Assistent-Sync/blob/e3a99a603a1e0bda020c2ef88a8c004388c8af05/widget.json",
+  "source": "https://github.com/qlerup/Home-Assistent-Sync/blob/892c81e81c4ae6e49d56bc747b02a34cd6f9fe7a/widget.json",
   "compatibility": {
     "models": [
       "CB01"
@@ -20,13 +20,13 @@
     "abis": [
       "armeabi-v7a"
     ],
-    "minStudioVersion": "0.52.57"
+    "minStudioVersion": "0.52.60"
   },
   "permissions": [],
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.1.1/widget.json",
-    "size": 37350,
-    "sha256": "d0aed32f147afe281ff7f479853e7b2bbae62157f6d241271fae47c9dc39cebb"
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.1.2/widget.json",
+    "size": 37536,
+    "sha256": "64a3064a6f42e1d663e30e55d349adf481b7def524e6fd9566c78725c1f4c8a4"
   },
   "icon": {
     "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.0.1/icon.png",
