@@ -671,3 +671,5 @@ settings receiver and runtime in their own repository.
 ### Home Assistant entity widgets
 
 Use native kind `homeassistant` with Studio 0.52.54+. The host provides per-placement entity type and entity selectors. The trusted Windows provider stores the connection token using DPAPI and forwards supported commands through the selected-entity UltraBar API. No server address or token belongs in widget.json.
+
+Studio 0.52.57 supports package-owned Home Assistant layouts in both sizes. Bind to `values.domain`, `values.state`, `values.title`, `values.controls` and capability values. A panel node with `op: control` and a normalized box defines a touch region. Set its `action` to power, press, activate, brightness, hue, temperature, cover or stop. Conditional nodes use the same visibility rules as artwork. The provider and HA independently check whether each command is permitted. Bars optionally accept `vertical: true` for top-down fill.

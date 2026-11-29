@@ -429,6 +429,7 @@
             "bar",
             "text",
             "swatch",
+            "control",
             "rect",
             "grid",
             "group"

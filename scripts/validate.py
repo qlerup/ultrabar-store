@@ -209,6 +209,8 @@ def validate_tree(root,verify_assets=False,generated_catalog=False):
             if kind=='corebar-widget' and (compat.get('abis')!=['armeabi-v7a'] or compat.get('models')!=['CB01'] or not compat.get('lineosVersions') or not set(compat['lineosVersions'])<= {'1.0.8','1.0.9'}):raise ValueError('Declare tested CB01/ARM32/LineOS 1.0.8 or 1.0.9 compatibility')
             if any(preset.get('images') for w in widgets for preset in w.get('studio', {}).get('presentation', {}).get('presets', [])) and valid_version(compat['minStudioVersion']) < (0,52,24):
                 raise ValueError('Package image presets require Studio 0.52.24+.')
+            if any(w.get('kind')=='homeassistant' and 'layout' in w.get('studio',{}) for w in widgets) and valid_version(compat['minStudioVersion']) < (0,52,57):
+                raise ValueError('Home Assistant package layouts require Studio 0.52.57+.')
             if any(w.get('kind')=='homeassistant' for w in widgets) and valid_version(compat['minStudioVersion']) < (0,52,54):
                 raise ValueError('Home Assistant widgets require Studio 0.52.54+.')
             if widget_studio_contract.requires_notification_runtime(widgets) and valid_version(compat['minStudioVersion']) < (0, 52, 35):
