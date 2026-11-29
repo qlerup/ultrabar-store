@@ -234,12 +234,12 @@
       "id": "studio.drive.widget",
       "name": "Studio Drive Usage",
       "description": "Compact card shows one drive and its usage. Choose Large or Small and arrange the card in the CoreBAR preview.",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "type": "corebar-widget",
       "license": "Proprietary; unmodified official releases may be used",
-      "source": "https://github.com/qlerup/studio-drive-usage/blob/893f23ac6f2c6b3e647ff2bf366094be8edaaedf/widget.json",
+      "source": "https://github.com/qlerup/studio-drive-usage/blob/caa6971b30928b3afade1b6e4eed721c1330a507/widget.json",
       "compatibility": {
-        "minStudioVersion": "0.52.18",
+        "minStudioVersion": "0.52.23",
         "hostApi": 1,
         "models": [
           "CB01"
@@ -254,9 +254,9 @@
       },
       "permissions": [],
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.3.1/widget.json",
-        "size": 6851,
-        "sha256": "fd37383033950a2704684c1c9bdef1949d5671dc05a764da8089683e55dfe66e"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.3.2/widget.json",
+        "size": 7465,
+        "sha256": "ce4317c1b00bd7335cbc7ab247a39fb308ddef8f7ad048a56454254c6df94c4f"
       },
       "icon": {
         "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.3.0/icon.png",
@@ -270,11 +270,11 @@
       "id": "studio.home-assistant",
       "name": "Home Assistent Sync",
       "description": "See and control selected Home Assistant entities with capability-aware light and cover controls.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "type": "corebar-widget",
       "license": "MIT",
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/Home-Assistent-Sync/blob/e3a99a603a1e0bda020c2ef88a8c004388c8af05/widget.json",
+      "source": "https://github.com/qlerup/Home-Assistent-Sync/blob/892c81e81c4ae6e49d56bc747b02a34cd6f9fe7a/widget.json",
       "compatibility": {
         "models": [
           "CB01"
@@ -287,13 +287,13 @@
         "abis": [
           "armeabi-v7a"
         ],
-        "minStudioVersion": "0.52.57"
+        "minStudioVersion": "0.52.60"
       },
       "permissions": [],
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.1.1/widget.json",
-        "size": 37350,
-        "sha256": "d0aed32f147afe281ff7f479853e7b2bbae62157f6d241271fae47c9dc39cebb"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.1.2/widget.json",
+        "size": 37536,
+        "sha256": "64a3064a6f42e1d663e30e55d349adf481b7def524e6fd9566c78725c1f4c8a4"
       },
       "icon": {
         "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.0.1/icon.png",
@@ -306,12 +306,12 @@
       "id": "studio.system.widget",
       "name": "Studio System Monitor",
       "description": "Compact card shows CPU, RAM or GPU usage. Choose Large or Small and arrange the card in the CoreBAR preview.",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "type": "corebar-widget",
       "license": "Proprietary; unmodified official releases may be used",
-      "source": "https://github.com/qlerup/studio-system-monitor/blob/61e7fb8a13446b0b65be4bb05f0593d00a2b3787/widget.json",
+      "source": "https://github.com/qlerup/studio-system-monitor/blob/5982cd26098aa0a75d84d19a21b92901659d5216/widget.json",
       "compatibility": {
-        "minStudioVersion": "0.52.18",
+        "minStudioVersion": "0.52.23",
         "hostApi": 1,
         "models": [
           "CB01"
@@ -326,9 +326,9 @@
       },
       "permissions": [],
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.3.1/widget.json",
-        "size": 5012,
-        "sha256": "d419980b123417b18fad954db9d2a6a827fc14566be575e1a569f2144be24e72"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.3.2/widget.json",
+        "size": 5311,
+        "sha256": "034aa3d6cb24c54c6faa670b50c3e2214774fc1123adbb50173dbc047a707ee5"
       },
       "icon": {
         "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.3.0/icon.png",
