@@ -3,6 +3,8 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  repository_dispatch:
+    types: [store-catalog-merged]
   workflow_run:
     workflows: [Store submission checks]
     types: [completed]

@@ -186,6 +186,7 @@ jobs:
           for attempt in {1..6}; do
             state=$(gh pr view "$PR_NUMBER" --repo "$GITHUB_REPOSITORY" --json state --jq .state)
             if [[ "$state" == MERGED ]]; then
+              gh api --method POST "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=store-catalog-merged
               gh api --method POST "repos/$GITHUB_REPOSITORY/dispatches" -f event_type=store-update-merged
               exit 0
             fi
