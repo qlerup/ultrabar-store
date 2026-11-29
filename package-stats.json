@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1795983708,
+  "generatedAt": 1795984167,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
@@ -18,8 +18,8 @@
     },
     "studio.bambu": {
       "repository": "https://github.com/qlerup/ultrabar-bambu",
-      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-bambu-2.8.9/widget.json",
-      "downloads": 29,
+      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-bambu-2.8.10/widget.json",
+      "downloads": 0,
       "issues": 0,
       "stale": false
     },
