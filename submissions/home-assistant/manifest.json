@@ -1,0 +1,38 @@
+{
+    "schemaVersion":  1,
+    "id":  "studio.home-assistant",
+    "name":  "Home Assistant",
+    "description":  "See and control selected Home Assistant entities with capability-aware light and cover controls.",
+    "version":  "1.0.0",
+    "type":  "corebar-widget",
+    "license":  "MIT",
+    "publisher":  "qlerup",
+    "source":  "https://github.com/qlerup/ultrabar-home-widget/blob/796f4921f32aab9668dfc792b38c23ce10666c22/widget.json",
+    "compatibility":  {
+                          "models":  [
+                                         "CB01"
+                                     ],
+                          "lineosVersions":  [
+                                                 "1.0.8",
+                                                 "1.0.9"
+                                             ],
+                          "hostApi":  1,
+                          "abis":  [
+                                       "armeabi-v7a"
+                                   ],
+                          "minStudioVersion":  "0.52.54"
+                      },
+    "permissions":  [
+
+                    ],
+    "artifact":  {
+                     "url":  "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.0.0/widget.json",
+                     "sha256":  "9719bd68fac5f6dd5ef475560340b1948dfcbfaffcdcf871fec4e869282deeed",
+                     "size":  317
+                 },
+    "icon":  {
+                 "url":  "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.0.0/icon.png",
+                 "sha256":  "399884d6b857b080a65edb6c39e6fe9fbbeba68e24784e45e35ba8c7c2d4a9dc",
+                 "size":  41271
+             }
+}
