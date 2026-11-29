@@ -667,3 +667,7 @@ adapters; new executable renderer behavior still needs a runtime update. Changin
 package choices, labels or artwork within this API needs only a package update.
 This is independent of Android app settings API 1, where apps implement their own
 settings receiver and runtime in their own repository.
+
+### Home Assistant entity widgets
+
+Use native kind `homeassistant` with Studio 0.52.54+. The host provides per-placement entity type and entity selectors. The trusted Windows provider stores the connection token using DPAPI and forwards supported commands through the selected-entity UltraBar API. No server address or token belongs in widget.json.

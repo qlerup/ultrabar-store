@@ -122,7 +122,7 @@ def widget_package(raw):
         base={k:v for k,v in w.items() if k in ('name','kind','background','textColor','accent')}
         if w.get('kind')=='scene' and (not isinstance(w.get('studio'),dict) or 'layout' not in w['studio']):
             raise StoreError('A scene widget requires its own layout.')
-        if w.get('kind') in ('bambu','scene'):
+        if w.get('kind') in ('bambu','scene','homeassistant'):
             if not isinstance(w.get('name'),str) or not 1<=len(w['name'])<=100:raise StoreError('Invalid printer widget name.')
             for color in ('background','textColor','accent'):
                 if color in w and not re.fullmatch(r'#[a-fA-F0-9]{6}',str(w[color])):raise StoreError('Invalid widget color.')
@@ -209,6 +209,8 @@ def validate_tree(root,verify_assets=False,generated_catalog=False):
             if kind=='corebar-widget' and (compat.get('abis')!=['armeabi-v7a'] or compat.get('models')!=['CB01'] or not compat.get('lineosVersions') or not set(compat['lineosVersions'])<= {'1.0.8','1.0.9'}):raise ValueError('Declare tested CB01/ARM32/LineOS 1.0.8 or 1.0.9 compatibility')
             if any(preset.get('images') for w in widgets for preset in w.get('studio', {}).get('presentation', {}).get('presets', [])) and valid_version(compat['minStudioVersion']) < (0,52,24):
                 raise ValueError('Package image presets require Studio 0.52.24+.')
+            if any(w.get('kind')=='homeassistant' for w in widgets) and valid_version(compat['minStudioVersion']) < (0,52,54):
+                raise ValueError('Home Assistant widgets require Studio 0.52.54+.')
             if widget_studio_contract.requires_notification_runtime(widgets) and valid_version(compat['minStudioVersion']) < (0, 52, 35):
                 raise ValueError('Widget notifications and bell sounds require Studio 0.52.35 or newer.')
             if any(w.get('kind')=='scene' or 'sounds' in w.get('studio',{}) or 'expanded' in w.get('studio',{}).get('layout',{}) or any(isinstance(v,dict) for v in w.get('studio',{}).get('layout',{}).values()) for w in widgets) and valid_version(compat['minStudioVersion']) < (0,52,23):
