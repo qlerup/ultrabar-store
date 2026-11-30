@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "qlerup.core.pc-standby",
   "name": "PC Standby",
-  "description": "Keep Core awake while Studio is connected. When Studio is unreachable, touch wakes the display for 30 seconds.",
+  "description": "Follow Studio standby and restore Wi-Fi and wireless ADB on the paired Core after a connection loss.",
   "version": "1.1.5",
   "type": "corebar-app",
   "publisher": "qlerup",
