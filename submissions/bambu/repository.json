@@ -1,6 +1,6 @@
 {
   "repository": "qlerup/ultrabar-bambu",
-  "commit": "1c0f30dd061926c7ea1a6f305a93d2ef0b52a0e4",
-  "release": "v2.8.10",
+  "commit": "1926e38c8dd9343b9c435d85dd2417855aa0308a",
+  "release": "v2.8.12",
   "type": "corebar-widget"
 }
