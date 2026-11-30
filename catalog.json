@@ -115,11 +115,11 @@
       "schemaVersion": 1,
       "id": "qlerup.core.pc-standby",
       "name": "PC Standby",
-      "description": "Keep Core awake while Studio is connected. When Studio is unreachable, touch wakes the display for 30 seconds.",
-      "version": "1.1.4",
+      "description": "Follow Studio standby and restore Wi-Fi and wireless ADB on the paired Core after a connection loss.",
+      "version": "1.1.5",
       "type": "corebar-app",
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-core-standby/blob/aa853c80497a401734d0520f2bab1ea28c441102/AndroidManifest.xml",
+      "source": "https://github.com/qlerup/ultrabar-core-standby/blob/af821c467065c0684a46376d6723a77ac118f270/AndroidManifest.xml",
       "license": "Proprietary; unmodified official releases may be used",
       "compatibility": {
         "minStudioVersion": "0.52.26",
@@ -139,18 +139,20 @@
         "android.permission.FOREGROUND_SERVICE",
         "android.permission.RECEIVE_BOOT_COMPLETED",
         "android.permission.WAKE_LOCK",
-        "android.permission.WRITE_SETTINGS"
+        "android.permission.WRITE_SETTINGS",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_WIFI_STATE"
       ],
       "android": {
         "packageId": "dk.qlerup.corestandby",
-        "versionCode": 114,
+        "versionCode": 115,
         "minSdk": 26,
         "signerSha256": "d336c808d454d6d9737e9663a1514da3c21ae572f605916cc3972ce49290c8ea"
       },
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.1.4/app.apk",
-        "size": 25197,
-        "sha256": "2e525b951a01c8e93b476721c89d7cf7fe3354972fb4fa755014e934e2a72c6a"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.1.5/app.apk",
+        "size": 29293,
+        "sha256": "4459f3cd1dd3f1a2b78769402ad2cf9696d94f3b318932e7b1b594a2ef30ea56"
       },
       "icon": {
         "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.0.0/icon.png",
