@@ -445,6 +445,19 @@
             "maximum": 1000
           }
         },
+        "compare": {
+          "type": "object",
+          "required": ["left", "right", "op", "offset"],
+          "additionalProperties": false,
+          "properties": {
+            "left": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_.]{0,95}$"},
+            "right": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_.]{0,95}$"},
+            "op": {"enum": ["below", "within"]},
+            "offset": {"type": "number", "minimum": -1000000, "maximum": 1000000}
+          },
+          "if": {"properties": {"op": {"const": "within"}}},
+          "then": {"properties": {"offset": {"minimum": 0}}}
+        },
         "feedback": {
           "enum": ["pulse"]
         },
