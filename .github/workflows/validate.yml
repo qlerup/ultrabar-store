@@ -73,6 +73,7 @@ jobs:
           repository: ${{ github.repository }}
           ref: ${{ needs.sync.outputs.head || format('refs/pull/{0}/head', env.PR_NUMBER) }}
           path: submitted
+          fetch-depth: 0
           persist-credentials: false
       - name: Record reviewed commit
         id: review
@@ -105,7 +106,7 @@ jobs:
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 -I trusted/scripts/comment.py
+        run: python3 -I trusted/scripts/comment.py trusted submitted
   report-validation:
     needs: [sync, validate]
     if: >-

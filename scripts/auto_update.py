@@ -38,7 +38,18 @@ def eligibility(base, submitted, author, paths):
     if any(p[len(prefix):] not in allowed for p in paths):
         return False, 'Manual approval: unexpected package file.'
     for key in ('id','type','publisher','permissions','license'):
-        if key not in old or old[key]!=new.get(key):return False, 'Manual approval: changed '+key+'.'
+        if key not in old or old[key]!=new.get(key):
+            if key == 'permissions':
+                before = old.get(key) or []
+                after = new.get(key) or []
+                if all(isinstance(items, list) and all(isinstance(item, str) for item in items)
+                       for items in (before, after)):
+                    changes = []
+                    for label, values in [('Added', set(after)-set(before)), ('Removed', set(before)-set(after))]:
+                        if values:
+                            changes.append(label + ' ' + ', '.join(sorted(values)) + '.')
+                    return False, 'The package permission declaration changed. ' + (' '.join(changes) or 'Review the updated declaration.')
+            return False, 'Manual approval: changed '+key+'.'
     # An updated UI, settings schema or minimum Studio version is part of a
     # routine release. The trusted package validator checks the new contract.
     old_compat=dict(old.get('compatibility',{}));new_compat=dict(new.get('compatibility',{}))

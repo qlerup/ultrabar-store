@@ -41,6 +41,16 @@ class UpdatePolicyTests(unittest.TestCase):
  def test_permission_identity_compatibility_changes_stay_manual(self):
   for field,value in (('permissions',['INTERNET']),('id','alice.another'),('publisher','bob'),('type','studio-plugin'),('compatibility',{'hostApi':2}),('license','Changed'),('version','1.0.0')):
    self.new=dict(self.old,version='1.0.1');self.new[field]=value;self.save();self.assertFalse(self.check(),field)
+ def test_comment_explains_added_and_removed_permissions(self):
+  from comment import render_comment
+  self.old['permissions']=['KEEP','OLD'];self.new['permissions']=['KEEP','NEW'];self.save()
+  ok, reason=eligibility(self.base,self.head,'alice',self.paths)
+  self.assertFalse(ok)
+  body=render_comment(dict(ready=True,manual_review=reason),'owner/store','1')
+  self.assertIn('Why this update needs manual review',body)
+  self.assertIn('Added NEW.',body);self.assertIn('Removed OLD.',body)
+  self.assertNotIn('KEEP',body)
+  self.assertNotIn('needs manual review',render_comment(dict(ready=True),'owner/store','1'))
  def test_workflow_other_package_and_unknown_files_stay_manual(self):
   for path in ('.github/workflows/validate.yml','submissions/other/widget.json',self.prefix+'script.sh'):
    self.assertFalse(self.check(paths=self.paths+[path]),path)

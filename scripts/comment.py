@@ -1,7 +1,26 @@
 """Update one PR comment using only trusted checks; never execute PR code."""
-import json,os,html
+import json,os,html,sys
 from pathlib import Path
 from urllib.request import Request,urlopen
+
+# Isolated workflow execution imports policy only from the trusted checkout.
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from auto_update import changed_files, eligibility, git
+
+def review_reason(base, submitted, pr):
+    base_sha = git(base, 'rev-parse', 'HEAD').decode().strip()
+    head = pr['head']['sha']
+    ancestor = git(submitted, 'merge-base', base_sha, head).decode().strip()
+    try:
+        paths = changed_files(submitted, ancestor, head)
+    except ValueError as error:
+        return str(error)
+    eligible, reason = eligibility(base, submitted, pr['user']['login'], paths)
+    if not eligible:
+        return reason.removeprefix('Manual approval: ').strip()
+    if any(label['name'] == 'store-manual-review' for label in pr.get('labels', [])):
+        return 'A maintainer requested review with the store-manual-review label.'
+    return None
 
 MARKER='<!-- ultrabar-store-check -->'
 
@@ -20,6 +39,10 @@ def render_comment(result,repo,run_id,sha=''):
             body+=item
         if len(errors)>40:body+='More errors are listed in the full run log.\n\n'
         body+='Correct the listed files in your upstream app repository, rebuild/release when needed, then copy the matching files and updated release metadata into this PR. Do not edit the generated catalog.\n\n'
+    elif ready and result.get('manual_review'):
+        body+='### Why this update needs manual review\n\n'
+        body+='<pre>'+html.escape(result['manual_review'][:1800])+'</pre>\n\n'
+        body+='A Store maintainer must review this change before merge.\n\n'
     elif ready:
         body+='All automated checks passed for this commit. New packages still require maintainer approval. Eligible existing-package updates are evaluated by the **Merge eligible package update** job under the existing policy.\n\n'
     else:
@@ -47,6 +70,8 @@ def main():
     if expected and pr['head']['sha']!=expected:raise SystemExit('A newer commit exists; leaving its review comment untouched.')
     p=Path(os.environ['STORE_RESULT'])
     r=json.loads(p.read_text()) if p.exists() else dict(ready=False,errors=['The automated run did not finish. Inspect the Actions log and rerun it.'],notes=[],checks=[])
+    if r.get('ready') and pr['state']=='open':
+        r['manual_review']=review_reason(Path(sys.argv[1]),Path(sys.argv[2]),pr)
     body=render_comment(r,repo,os.environ['GITHUB_RUN_ID'],expected)
     existing=None
     for page in range(1,11):
