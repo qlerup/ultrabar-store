@@ -7,9 +7,9 @@
       "name": "Flip Clock HD",
       "type": "corebar-app",
       "description": "A fullscreen photographic flip-clock screensaver that runs on Core even when Studio is closed. Deploy once and choose the theme, date, seconds and idle delay in Studio.",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-flip-clock-hd/blob/78c643f45ac7cc070e3e93bac66ad91d6e730b35/AndroidManifest.xml",
+      "source": "https://github.com/qlerup/ultrabar-flip-clock-hd/blob/0388590ede9247e5536c4fd06bbbab486ebd4f7a/AndroidManifest.xml",
       "license": "Proprietary; unmodified official releases may be used",
       "compatibility": {
         "minStudioVersion": "0.52.30",
@@ -27,7 +27,7 @@
       "permissions": [],
       "android": {
         "packageId": "dk.qlerup.flipclock",
-        "versionCode": 111,
+        "versionCode": 112,
         "minSdk": 26,
         "signerSha256": "a2ffc4fd3545404750bd482b0332a30727e581dc70fd4f0cc6d34b22837f1fc8"
       },
@@ -95,15 +95,19 @@
               {
                 "value": "100",
                 "label": "100 seconds"
+              },
+              {
+                "value": "never",
+                "label": "Never"
               }
             ]
           }
         ]
       },
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.1.1/app.apk",
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.1.2/app.apk",
         "size": 1098952,
-        "sha256": "340cbb67d67187df1efa55e2e23b93e1976889e5b096179b0f2f07c93589e5cc"
+        "sha256": "861e0910a35790abbec367f1d4e42b26ef3c2fd6a22f108e8c28945ffca4eafd"
       },
       "icon": {
         "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.0.0/icon.png",
