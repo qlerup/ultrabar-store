@@ -5,6 +5,8 @@ package supplies its settings panel, including the available choices, colors
 and defaults. Save and Deploy applies each placed card's settings to Core.
 The widget compares each live nozzle temperature with its target. A nozzle more than 2 °C below an active target shows orange. Within 2 °C it shows soft green. More than 2 degrees above an active target shows blue for cooling. An inactive or missing target uses the normal background.
 
+Expanded hotend tiles show the filament material beside a larger square color swatch at the far right.
+
 H2C and H3C temperature presets use at least two rows.
 
 Bambu LAN printer widgets for CoreBAR. Set up printers in **UltraBar Studio on

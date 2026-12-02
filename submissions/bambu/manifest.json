@@ -3,11 +3,11 @@
   "id": "studio.bambu",
   "name": "Bambu",
   "description": "Monitor Bambu prints on CoreBAR with live readings, completion and error notifications, and optional screen wake.",
-  "version": "2.8.15",
+  "version": "2.8.16",
   "type": "corebar-widget",
   "license": "Proprietary; unmodified official releases may be used",
   "publisher": "qlerup",
-  "source": "https://github.com/qlerup/ultrabar-bambu/blob/7b3e6ade185a4a96e08f6031953118b53a17e65c/widget.json",
+  "source": "https://github.com/qlerup/ultrabar-bambu/blob/98ad8bb71d9f84a9c405f69d1e7fc0bf80c62fab/widget.json",
   "compatibility": {
     "minStudioVersion": "0.52.77",
     "hostApi": 1,
@@ -23,9 +23,9 @@
   },
   "permissions": [],
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-bambu-2.8.15/widget.json",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-bambu-2.8.16/widget.json",
     "size": 62314,
-    "sha256": "bca5bcf1cd192a12a135361f4e9ba4b39e3a498ad6a700844c6bb5fca94e7001"
+    "sha256": "0bff85691eb0612360b4368cfcf757b818d45ff40b890a6f605c090935361bd4"
   },
   "icon": {
     "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-bambu-2.8.7/icon.png",
