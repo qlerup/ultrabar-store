@@ -3,10 +3,10 @@
   "id": "qlerup.core.pc-standby",
   "name": "PC Standby",
   "description": "Follow Studio standby and restore Wi-Fi and wireless ADB on the paired Core after a connection loss.",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "type": "corebar-app",
   "publisher": "qlerup",
-  "source": "https://github.com/qlerup/ultrabar-core-standby/blob/ba4fb4aad8d8c10b34e3bdcc94e0d3a416343693/AndroidManifest.xml",
+  "source": "https://github.com/qlerup/ultrabar-core-standby/blob/510b8af30623589625cfc674629a12b57fbc87fe/AndroidManifest.xml",
   "license": "Proprietary; unmodified official releases may be used",
   "compatibility": {
     "minStudioVersion": "0.52.26",
@@ -32,14 +32,14 @@
   ],
   "android": {
     "packageId": "dk.qlerup.corestandby",
-    "versionCode": 116,
+    "versionCode": 117,
     "minSdk": 26,
     "signerSha256": "d336c808d454d6d9737e9663a1514da3c21ae572f605916cc3972ce49290c8ea"
   },
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.1.6/app.apk",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.1.7/app.apk",
     "size": 29293,
-    "sha256": "491a0a88e67cb20ea8fde062a3e44478850d6399e6ab796584041b76e0d6c60c"
+    "sha256": "684ae3f7d036a7b99a070606fa91f0e64a575797a36eb399007e81e1746c9177"
   },
   "icon": {
     "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.0.0/icon.png",
