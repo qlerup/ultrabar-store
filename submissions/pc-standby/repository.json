@@ -1,6 +1,6 @@
 {
   "repository": "qlerup/ultrabar-core-standby",
-  "commit": "510b8af30623589625cfc674629a12b57fbc87fe",
-  "release": "v1.1.7",
+  "commit": "4f8c3c0c601414342cebbe4b097096dcd80ff1f9",
+  "release": "v1.1.8",
   "type": "corebar-app"
 }
