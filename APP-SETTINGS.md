@@ -700,3 +700,12 @@ Omit `tabs` for the flat form. A widget with a connection picker can place the
 picker and its management button before the fields in a named tab by setting
 `widgets[].studio.connection.tab` to that tab ID. Omit it to keep the picker
 above the settings. Setting values continue to use their existing field keys.
+
+## Configurable widget event sounds (Studio 0.52.83+)
+
+Use `widgets[].studio.soundSettings` to map an event with a declared sound to
+a package-owned choice field, for example `{"success":"completionSound","error":"errorSound"}`.
+Each choice value names a melody in `studio.sounds`, or `silent` for a banner
+without audio. The field default applies to existing cards. Events without a
+binding use their usual event melody. This controls audio for events already
+emitted by the provider. Set the minimum Studio version to at least 0.52.83.

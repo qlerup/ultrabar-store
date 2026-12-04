@@ -397,6 +397,13 @@
       "type": "object",
       "description": "Named tone sequences. Each note is frequency in Hz and duration in milliseconds, with an optional third value of bell. Maximum total 580 ms per event."
     },
+    "soundSettings": {
+      "type": "object",
+      "minProperties": 1,
+      "maxProperties": 16,
+      "propertyNames": {"pattern": "^[a-z][a-z0-9_.-]{0,63}$"},
+      "additionalProperties": {"type": "string", "pattern": "^[a-zA-Z][a-zA-Z0-9_]{0,63}$"}
+    },
     "notifications": {
       "type": "object",
       "description": "Core banners for events emitted by the widget's trusted provider. Messages can include the {source} display name.",

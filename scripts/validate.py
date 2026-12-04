@@ -211,6 +211,8 @@ def validate_tree(root,verify_assets=False,generated_catalog=False):
                 raise ValueError('Package image presets require Studio 0.52.24+.')
             if widget_studio_contract.requires_card_text_alignment(widgets) and valid_version(compat['minStudioVersion']) < (0,52,61):
                 raise ValueError('Card text alignment requires Studio 0.52.61+.')
+            if widget_studio_contract.requires_sound_settings(widgets) and valid_version(compat['minStudioVersion']) < (0,52,83):
+                raise ValueError('Configurable event sounds require Studio 0.52.83+.')
             if widget_studio_contract.requires_settings_tabs(widgets) and valid_version(compat['minStudioVersion']) < (0,52,81):
                 raise ValueError('Settings tabs require Studio 0.52.81+.')
             if widget_studio_contract.requires_press_feedback(widgets) and valid_version(compat['minStudioVersion']) < (0,52,60):
