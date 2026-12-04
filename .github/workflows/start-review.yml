@@ -1,0 +1,30 @@
+name: Start trusted Store review
+on:
+  workflow_run:
+    workflows: [Store submission received]
+    types: [completed]
+permissions:
+  actions: write
+  pull-requests: read
+jobs:
+  review:
+    if: github.event.workflow_run.event == 'pull_request' && github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Find the open submission and request validation on main
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HEAD_REPO: ${{ github.event.workflow_run.head_repository.full_name }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          HEAD_SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          pulls=$(gh api --method GET "repos/$GITHUB_REPOSITORY/pulls" \
+            -f state=open -f base=main -f "head=${HEAD_REPO%%/*}:$HEAD_BRANCH")
+          number=$(jq -r --arg repo "$HEAD_REPO" --arg sha "$HEAD_SHA" \
+            '.[] | select(.head.repo.full_name == $repo and .head.sha == $sha) | .number' <<< "$pulls")
+          if [[ -z "$number" ]]; then
+            echo 'The submission has closed or its head has changed.'
+            exit 0
+          fi
+          [[ "$number" =~ ^[0-9]+$ ]]
+          gh workflow run validate.yml --repo "$GITHUB_REPOSITORY" --ref main -f "pr_number=$number"
