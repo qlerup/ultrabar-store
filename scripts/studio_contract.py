@@ -22,6 +22,8 @@ def manifest_issues(manifest):
             if kind!='corebar-app':raise ValueError('settings belongs to corebar-app; native widgets use widget.json settings.')
             version=manifest.get('compatibility',{}).get('minStudioVersion','')
             if not isinstance(version,str) or not __import__('re').fullmatch(r'\d+\.\d+\.\d+',version) or tuple(map(int,version.split('.'))) < (0,45,0):raise ValueError('Settings API 1 requires minStudioVersion 0.45.0 or newer.')
+            if 'tabs' in manifest['settings'] and tuple(map(int, version.split('.'))) < (0,52,81):
+                raise ValueError('Settings tabs require Studio 0.52.81+.')
             if any(field['type'] == 'color' for field in manifest['settings']['fields']) and tuple(map(int, version.split('.'))) < (0, 52, 18):
                 raise ValueError('Color settings require minStudioVersion 0.52.18 or newer.')
         except (ValueError,AttributeError) as exc:problem('settings',str(exc),'Follow APP-SETTINGS.md and include the identical studio-settings.json in the source and APK assets.')

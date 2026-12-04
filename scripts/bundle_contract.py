@@ -19,6 +19,8 @@ def validate(manifest,parse):
         raise ValueError('Android widget providers require Studio 0.52.18+.')
     if _panel.requires_card_text_alignment(templates) and tuple(map(int,manifest['compatibility']['minStudioVersion'].split('.'))) < (0,52,61):
         raise ValueError('Card text alignment requires Studio 0.52.61+.')
+    if _panel.requires_settings_tabs(templates) and tuple(map(int,manifest['compatibility']['minStudioVersion'].split('.'))) < (0,52,81):
+        raise ValueError('Settings tabs require Studio 0.52.81+.')
     if _panel.requires_press_feedback(templates) and tuple(map(int,manifest['compatibility']['minStudioVersion'].split('.'))) < (0,52,60):
         raise ValueError('Widget press feedback requires Studio 0.52.60+.')
     if _panel.requires_notification_runtime(templates) and tuple(map(int, manifest['compatibility']['minStudioVersion'].split('.'))) < (0, 52, 35):

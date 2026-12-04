@@ -43,7 +43,7 @@ activity also required by Studio. No arbitrary component names or transports.
 }
 ```
 
-Only `api` and `fields` are allowed. Use integer API 1 and 1-32 fields, within
+The descriptor requires `api` and `fields` and may include `tabs`. Use integer API 1 and 1-32 fields, within
 32 KiB. Every field needs stable unique `key`, `label`, `type` and valid `default`.
 Keys match `[a-zA-Z][a-zA-Z0-9_]{0,63}`. Labels contain 1-100 characters; optional
 `help` contains 1-500. Descriptions are plain text. Unknown properties are rejected.
@@ -673,3 +673,30 @@ settings receiver and runtime in their own repository.
 Use native kind `homeassistant` with Studio 0.52.54+. The host provides per-placement entity type and entity selectors. The trusted Windows provider stores the connection token using DPAPI and forwards supported commands through the selected-entity UltraBar API. No server address or token belongs in widget.json.
 
 Studio 0.52.57 supports package-owned Home Assistant layouts in both sizes. Bind to `values.domain`, `values.state`, `values.title`, `values.controls` and capability values. A panel node with `op: control` and a normalized box defines a touch region. Set its `action` to power, press, activate, brightness, hue, temperature, cover or stop. Conditional nodes use the same visibility rules as artwork. The provider and HA independently check whether each command is permitted. Bars optionally accept `vertical: true` for top-down fill.
+
+## Optional settings tabs (Studio 0.52.81+)
+
+Set `compatibility.minStudioVersion` to at least `0.52.81` when declaring tabs.
+Add this property next to `fields` in the app settings descriptor or in
+`widget.json → widgets[].studio.settings`. The package chooses the labels and
+display order. Each declared field belongs to exactly one tab. Tab IDs follow
+the field-key format and are unique within the descriptor.
+
+```json
+{
+ "api": 1,
+ "fields": [
+   {"key":"enabled","label":"Enabled","type":"boolean","default":true},
+   {"key":"delay","label":"Delay (ms)","type":"integer","min":0,"max":3000,"step":250,"default":1000}
+ ],
+ "tabs": [
+  {"id":"general","label":"General","fields":["enabled"]},
+  {"id":"timing","label":"Timing","fields":["delay"]}
+ ]
+}
+```
+
+Omit `tabs` for the flat form. A widget with a connection picker can place the
+picker and its management button before the fields in a named tab by setting
+`widgets[].studio.connection.tab` to that tab ID. Omit it to keep the picker
+above the settings. Setting values continue to use their existing field keys.

@@ -211,6 +211,8 @@ def validate_tree(root,verify_assets=False,generated_catalog=False):
                 raise ValueError('Package image presets require Studio 0.52.24+.')
             if widget_studio_contract.requires_card_text_alignment(widgets) and valid_version(compat['minStudioVersion']) < (0,52,61):
                 raise ValueError('Card text alignment requires Studio 0.52.61+.')
+            if widget_studio_contract.requires_settings_tabs(widgets) and valid_version(compat['minStudioVersion']) < (0,52,81):
+                raise ValueError('Settings tabs require Studio 0.52.81+.')
             if widget_studio_contract.requires_press_feedback(widgets) and valid_version(compat['minStudioVersion']) < (0,52,60):
                 raise ValueError('Widget press feedback requires Studio 0.52.60+.')
             if any(w.get('kind')=='homeassistant' and 'layout' in w.get('studio',{}) for w in widgets) and valid_version(compat['minStudioVersion']) < (0,52,57):
