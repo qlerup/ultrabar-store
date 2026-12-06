@@ -709,3 +709,12 @@ Each choice value names a melody in `studio.sounds`, or `silent` for a banner
 without audio. The field default applies to existing cards. Events without a
 binding use their usual event melody. This controls audio for events already
 emitted by the provider. Set the minimum Studio version to at least 0.52.83.
+
+### Local photo slideshows (Studio 0.52.84)
+
+A native widget with `kind: "slideshow"` declares panel API 2 and
+`sources: {"photos": "local.photos"}`. Add a string field named `photos` with
+an empty default and `maxLength: 2048`. Studio supplies the multiple-file picker,
+stores up to 31 ordered picture references per placed widget, and transfers the
+resized photos during Deploy. Core fills the card with a center crop and advances
+every six seconds. An empty selection displays a black card.

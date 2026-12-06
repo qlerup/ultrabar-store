@@ -43,6 +43,7 @@
       "type": "object",
       "additionalProperties": false,
       "properties": {
+        "photos": {"const": "local.photos"},
         "drive": {
           "const": "pc.drives"
         }
