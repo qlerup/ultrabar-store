@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796569702,
+  "generatedAt": 1796569864,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
-      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.1.2/app.apk",
-      "downloads": 36,
+      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.2.1/app.apk",
+      "downloads": 0,
       "issues": 0,
       "stale": false
     },
