@@ -1,0 +1,37 @@
+{
+  "widgetApi": 1,
+  "runtime": "studio-native-v1",
+  "widgets": [
+    {
+      "id": "photo-slideshow",
+      "name": "Photo Slideshow",
+      "kind": "slideshow",
+      "sizes": [
+        "large",
+        "small"
+      ],
+      "background": "#000000",
+      "textColor": "#ffffff",
+      "accent": "#73cbbf",
+      "studio": {
+        "api": 2,
+        "sources": {
+          "photos": "local.photos"
+        },
+        "settings": {
+          "api": 1,
+          "fields": [
+            {
+              "key": "photos",
+              "label": "Photos",
+              "type": "string",
+              "default": "",
+              "maxLength": 2048,
+              "help": "Choose up to 30 photos. Keep Studio connected to stream them in the order shown."
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
