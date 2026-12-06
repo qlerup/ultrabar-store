@@ -27,5 +27,15 @@
     "versionCode": 100,
     "minSdk": 26,
     "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
+  },
+  "artifact": {
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.0/app.apk",
+    "size": 21281,
+    "sha256": "7d6c23549e4cb4a28115f9fe537c8dcd4e3fec98e98eff861f58b05537f043ab"
+  },
+  "icon": {
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.0/icon.png",
+    "size": 3383,
+    "sha256": "d26be3214407f966d6cc732f728bbd9b899130b3703ebab767ec991a009f4c0a"
   }
 }
