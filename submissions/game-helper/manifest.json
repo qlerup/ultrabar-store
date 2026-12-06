@@ -4,9 +4,9 @@
   "name": "Game Helper",
   "type": "corebar-app",
   "description": "Show an opt-in ROB RUN guide card on Core. Tap to unfold, browse keys by color and location, and see Mini Drill, safe and cabinet counts.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "publisher": "qlerup",
-  "source": "https://github.com/qlerup/ultrabar-game-helper/blob/b1db0a7f918deb290a4d28104c3d386c17f715bb/AndroidManifest.xml",
+  "source": "https://github.com/qlerup/ultrabar-game-helper/blob/c0a62ce1fb04138e5645b167112a9a280ff0b998/AndroidManifest.xml",
   "license": "Proprietary; unmodified official releases may be used",
   "compatibility": {
     "minStudioVersion": "0.52.85",
@@ -24,17 +24,17 @@
   "permissions": [],
   "android": {
     "packageId": "dk.qlerup.gamehelper",
-    "versionCode": 101,
+    "versionCode": 102,
     "minSdk": 26,
     "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
   },
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.1/app.apk",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.2/app.apk",
     "size": 136121,
-    "sha256": "837060773303c20e746ed7e6a0f476cc09ebda33a473c39fb91d1c7f01c2b301"
+    "sha256": "b538a545d7acea1b27d3beb21b9853295f400ac3814ae84bafa32bab6fb5b8c2"
   },
   "icon": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.1/icon.png",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.2/icon.png",
     "size": 3383,
     "sha256": "d26be3214407f966d6cc732f728bbd9b899130b3703ebab767ec991a009f4c0a"
   },

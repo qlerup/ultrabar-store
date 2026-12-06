@@ -1,6 +1,6 @@
 # Game Helper
 
-A touch guide for the UltraBar X CoreBAR. When ROB RUN starts on your PC, the optional Game Helper monitor shows a compact card with the game icon and **Guide ready** on Core. Tap the card to unfold the guide. Pick a key color, district and location to see the equipment to pack and the contents behind that particular door. Tap **‹ Keys** to choose another. Manual browsing works offline.
+A touch guide for the UltraBar X CoreBAR. When ROB RUN starts on your PC, the optional Game Helper monitor shows a compact card with the game icon and **Guide ready** on Core. Tap the card to unfold the guide. Tapping Game Helper in the Core launcher opens the guide immediately. Pick a key color, district and location to see the equipment to pack and the contents behind that particular door. Tap **‹ Keys** to choose another. Manual browsing works offline.
 
 ## Setup
 
