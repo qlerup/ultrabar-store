@@ -1,10 +1,10 @@
 # Game Helper
 
-A touch guide for the UltraBar X CoreBAR. When ROB RUN starts on your PC, the optional Game Helper monitor updates the Android AppWidget to **Game running** where supported. Between sessions it shows **Guide ready**. Tap the card to unfold the guide. Tapping Game Helper in the Core launcher opens the guide immediately. Pick a key color, district and location to see the equipment to pack and the contents behind that particular door. Tap **‹ Keys** to choose another. Manual browsing works offline.
+A large ROB RUN widget for CoreBAR. Tapping the tile unfolds the guide in the bar. Choose a color, district, location and key for its equipment and room contents. Fold or swipe down to return. The tile shows Game running during a detected, enabled game session. Between sessions it shows the artwork and title.
 
 ## Setup
 
-1. Install Game Helper from UltraBar Store once approved, place Game Helper in a large Core slot and deploy with Studio. Studio 0.52.86 uses the full-art app tile with a Guide ready label. Hosts with Android AppWidget support can place the live widget instead. For local package testing, use the signed APK from the release. Use Studio to connect to the intended CoreBAR over Wi-Fi ADB at least once.
+1. Install Game Helper from UltraBar Store in Studio 0.52.87 or later, place the large widget and deploy. Replace the old Game Helper app shortcut when upgrading a profile created before this version.
 2. For automatic display, install the matching [desktop monitor from the release](https://github.com/qlerup/ultrabar-game-helper/releases/latest) on the same PC and under the same user as Studio. Windows users extract the Windows ZIP and run `install-windows.ps1` in PowerShell. Ubuntu users extract the Linux ZIP and run `sh install-linux.sh` from its folder. Ubuntu requires Python 3 and adb (included as a Studio package dependency).
 3. Open Game Helper settings in Studio, enable the supported games you want and apply the changes to Core. All games start disabled.
 4. The monitor starts immediately and at desktop login. Every five seconds it checks supported process names. It also picks up an already-running game and retries when the selected CoreBAR is offline. Leaving the guide on Core does not reopen it repeatedly during the same game session.
