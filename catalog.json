@@ -330,6 +330,41 @@
     },
     {
       "schemaVersion": 1,
+      "id": "studio.photo.slideshow",
+      "name": "Photo Slideshow",
+      "description": "Stream your photos from Studio to a large or small Core card. A four-picture memory buffer keeps playback local without saving photos on Core.",
+      "version": "1.0.2",
+      "type": "corebar-widget",
+      "license": "Proprietary; unmodified official releases may be used",
+      "source": "https://github.com/qlerup/ultrabar-photo-slideshow/blob/6387b169d5c1314be41ef56e52ce9fb828123c3f/widget.json",
+      "compatibility": {
+        "minStudioVersion": "0.52.84",
+        "hostApi": 1,
+        "models": [
+          "CB01"
+        ],
+        "abis": [
+          "armeabi-v7a"
+        ],
+        "lineosVersions": [
+          "1.0.9"
+        ]
+      },
+      "permissions": [],
+      "artifact": {
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-photo-slideshow-1.0.2/widget.json",
+        "size": 812,
+        "sha256": "afc5f3849d057bfd90470b813ca4d2ea97bbf15a5e43a510aea2c5243af3f867"
+      },
+      "icon": {
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-photo-slideshow-1.0.2/icon.png",
+        "size": 4069,
+        "sha256": "fd38074abf2c9179762bbac1c8e3b2fd93a6fc0027ec3c4e50c077a9a905cc6e"
+      },
+      "publisher": "qlerup"
+    },
+    {
+      "schemaVersion": 1,
       "id": "studio.system.widget",
       "name": "Studio System Monitor",
       "description": "Compact card shows CPU, RAM or GPU usage. Choose Large or Small and arrange the card in the CoreBAR preview.",
