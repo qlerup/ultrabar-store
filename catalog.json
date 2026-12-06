@@ -141,10 +141,10 @@
       "id": "qlerup.core.game-helper",
       "name": "Game Helper",
       "type": "corebar-app",
-      "description": "Show an opt-in ROB RUN guide card on Core. Tap to unfold, browse keys by color and location, and see Mini Drill, safe and cabinet counts.",
-      "version": "1.0.2",
+      "description": "A full-size ROB RUN widget with game artwork and status. Tap for room keys, Mini Drills and loot.",
+      "version": "1.0.3",
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-game-helper/blob/c0a62ce1fb04138e5645b167112a9a280ff0b998/AndroidManifest.xml",
+      "source": "https://github.com/qlerup/ultrabar-game-helper/blob/47aad8cc9750cc4a9a67f947e6aa1f430ca911fa/AndroidManifest.xml",
       "license": "Proprietary; unmodified official releases may be used",
       "compatibility": {
         "minStudioVersion": "0.52.85",
@@ -162,17 +162,17 @@
       "permissions": [],
       "android": {
         "packageId": "dk.qlerup.gamehelper",
-        "versionCode": 102,
+        "versionCode": 103,
         "minSdk": 26,
         "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
       },
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.2/app.apk",
-        "size": 136121,
-        "sha256": "b538a545d7acea1b27d3beb21b9853295f400ac3814ae84bafa32bab6fb5b8c2"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.3/app.apk",
+        "size": 136411,
+        "sha256": "2bb2fe9db6f6d50787928d0e3ea053cb4a9fb80c97a7845356667ca4951930b6"
       },
       "icon": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.2/icon.png",
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.3/icon.png",
         "size": 3383,
         "sha256": "d26be3214407f966d6cc732f728bbd9b899130b3703ebab767ec991a009f4c0a"
       },
@@ -185,6 +185,20 @@
             "type": "boolean",
             "default": false,
             "help": "Show the compact guide card when ROB RUN is running."
+          }
+        ]
+      },
+      "bundledWidgets": {
+        "widgetApi": 1,
+        "runtime": "android-appwidget-v1",
+        "widgets": [
+          {
+            "id": "game-guide",
+            "name": "Game Helper",
+            "provider": "GameWidget",
+            "sizes": [
+              "large"
+            ]
           }
         ]
       }
