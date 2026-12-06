@@ -1,0 +1,14 @@
+{
+  "widgetApi": 1,
+  "runtime": "android-appwidget-v1",
+  "widgets": [
+    {
+      "id": "game-guide",
+      "name": "Game Helper",
+      "provider": "GameWidget",
+      "sizes": [
+        "large"
+      ]
+    }
+  ]
+}
