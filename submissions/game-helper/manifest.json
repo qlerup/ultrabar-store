@@ -3,13 +3,13 @@
   "id": "qlerup.core.game-helper",
   "name": "Game Helper",
   "type": "corebar-app",
-  "description": "A large ROB RUN guide tile with game artwork. Tap for room keys, Mini Drills and loot.",
-  "version": "1.0.4",
+  "description": "A touch guide widget that unfolds in the Core bar. Pick a ROB RUN key by color and location to see equipment and room contents.",
+  "version": "1.0.5",
   "publisher": "qlerup",
-  "source": "https://github.com/qlerup/ultrabar-game-helper/blob/60d4bc103ccb75df184c02a756e2e68043ef2358/AndroidManifest.xml",
+  "source": "https://github.com/qlerup/ultrabar-game-helper/blob/78a941ce0ca0f87f1876a124bea73f87fd06af2f/AndroidManifest.xml",
   "license": "Proprietary; unmodified official releases may be used",
   "compatibility": {
-    "minStudioVersion": "0.52.85",
+    "minStudioVersion": "0.52.87",
     "hostApi": 1,
     "models": [
       "CB01"
@@ -24,17 +24,17 @@
   "permissions": [],
   "android": {
     "packageId": "dk.qlerup.gamehelper",
-    "versionCode": 104,
+    "versionCode": 105,
     "minSdk": 26,
     "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
   },
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.4/app.apk",
-    "size": 210065,
-    "sha256": "8f881f36902d2993f8cf450d4c4b19fc97075942bfbc35afa58dfca273269c08"
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.5/app.apk",
+    "size": 210211,
+    "sha256": "409778eb7dfc16543fb5e61bd93dd69e8a3bedbaab0b72e782d37cbf0620771c"
   },
   "icon": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.4/icon.png",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.5/icon.png",
     "size": 3383,
     "sha256": "d26be3214407f966d6cc732f728bbd9b899130b3703ebab767ec991a009f4c0a"
   },
@@ -47,6 +47,74 @@
         "type": "boolean",
         "default": false,
         "help": "Show the compact guide card when ROB RUN is running."
+      }
+    ]
+  },
+  "bundledWidgets": {
+    "widgetApi": 1,
+    "runtime": "studio-native-v1",
+    "widgets": [
+      {
+        "id": "game-guide",
+        "kind": "scene",
+        "name": "Game Helper",
+        "sizes": [
+          "large"
+        ],
+        "background": "#172126",
+        "accent": "#b5f2d5",
+        "textColor": "#eef6f2",
+        "studio": {
+          "api": 2,
+          "layout": {
+            "large": [
+              {
+                "op": "text",
+                "box": [
+                  0,
+                  0,
+                  260,
+                  240
+                ],
+                "text": "ROB RUN",
+                "font": 23,
+                "color": "#eef6f2",
+                "bold": true,
+                "align": "center"
+              }
+            ],
+            "small": [
+              {
+                "op": "text",
+                "box": [
+                  0,
+                  0,
+                  130,
+                  120
+                ],
+                "text": "ROB RUN",
+                "font": 13,
+                "color": "#eef6f2",
+                "bold": true,
+                "align": "center"
+              }
+            ],
+            "expanded": [
+              {
+                "op": "text",
+                "box": [
+                  0,
+                  0,
+                  1000,
+                  1000
+                ],
+                "text": "ROB RUN",
+                "size": 28,
+                "color": "#eef6f2"
+              }
+            ]
+          }
+        }
       }
     ]
   }

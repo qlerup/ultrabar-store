@@ -1,14 +1,68 @@
 {
   "widgetApi": 1,
-  "runtime": "android-appwidget-v1",
+  "runtime": "studio-native-v1",
   "widgets": [
     {
       "id": "game-guide",
+      "kind": "scene",
       "name": "Game Helper",
-      "provider": "GameWidget",
       "sizes": [
         "large"
-      ]
+      ],
+      "background": "#172126",
+      "accent": "#b5f2d5",
+      "textColor": "#eef6f2",
+      "studio": {
+        "api": 2,
+        "layout": {
+          "large": [
+            {
+              "op": "text",
+              "box": [
+                0,
+                0,
+                260,
+                240
+              ],
+              "text": "ROB RUN",
+              "font": 23,
+              "color": "#eef6f2",
+              "bold": true,
+              "align": "center"
+            }
+          ],
+          "small": [
+            {
+              "op": "text",
+              "box": [
+                0,
+                0,
+                130,
+                120
+              ],
+              "text": "ROB RUN",
+              "font": 13,
+              "color": "#eef6f2",
+              "bold": true,
+              "align": "center"
+            }
+          ],
+          "expanded": [
+            {
+              "op": "text",
+              "box": [
+                0,
+                0,
+                1000,
+                1000
+              ],
+              "text": "ROB RUN",
+              "size": 28,
+              "color": "#eef6f2"
+            }
+          ]
+        }
+      }
     }
   ]
 }
