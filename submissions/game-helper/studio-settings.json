@@ -1,0 +1,12 @@
+{
+  "api": 1,
+  "fields": [
+    {
+      "key": "rob_run",
+      "label": "ROB RUN",
+      "type": "boolean",
+      "default": false,
+      "help": "Show the compact guide card when ROB RUN is running."
+    }
+  ]
+}
