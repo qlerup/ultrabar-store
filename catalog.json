@@ -138,6 +138,47 @@
     },
     {
       "schemaVersion": 1,
+      "id": "qlerup.core.game-helper",
+      "name": "Game Helper",
+      "type": "corebar-app",
+      "description": "Browse ROB RUN room keys on Core. Select a location for its cabinets, safes and Mini Drill count. An optional desktop monitor opens the guide when the game starts.",
+      "version": "1.0.0",
+      "publisher": "qlerup",
+      "source": "https://github.com/qlerup/ultrabar-game-helper/blob/e10b33b123ed6e0c8169c34c03a29f3219b61483/AndroidManifest.xml",
+      "license": "Proprietary; unmodified official releases may be used",
+      "compatibility": {
+        "minStudioVersion": "0.52.85",
+        "hostApi": 1,
+        "models": [
+          "CB01"
+        ],
+        "lineosVersions": [
+          "1.0.9"
+        ],
+        "abis": [
+          "armeabi-v7a"
+        ]
+      },
+      "permissions": [],
+      "android": {
+        "packageId": "dk.qlerup.gamehelper",
+        "versionCode": 100,
+        "minSdk": 26,
+        "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
+      },
+      "artifact": {
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.0/app.apk",
+        "size": 21281,
+        "sha256": "7d6c23549e4cb4a28115f9fe537c8dcd4e3fec98e98eff861f58b05537f043ab"
+      },
+      "icon": {
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.0/icon.png",
+        "size": 3383,
+        "sha256": "d26be3214407f966d6cc732f728bbd9b899130b3703ebab767ec991a009f4c0a"
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "qlerup.core.pc-standby",
       "name": "PC Standby",
       "description": "Follow Studio standby and restore Wi-Fi and wireless ADB on the paired Core after a connection loss.",
