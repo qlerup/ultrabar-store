@@ -7,9 +7,9 @@
       "name": "Flip Clock HD",
       "type": "corebar-app",
       "description": "A fullscreen flip-clock screensaver for Core with photographic faces and a snowy Christmas railway station. Choose a Christmas countdown to 24 or 25 December, or enjoy the theme without a countdown.",
-      "version": "1.2.2",
+      "version": "1.2.3",
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-flip-clock-hd/blob/4028ea08ce5df28af77881619d487838cfa0de3e/AndroidManifest.xml",
+      "source": "https://github.com/qlerup/ultrabar-flip-clock-hd/blob/cd05fbe24ffab04fa2ea60e21731b617cd00b1b3/AndroidManifest.xml",
       "license": "Proprietary; unmodified official releases may be used",
       "compatibility": {
         "minStudioVersion": "0.52.30",
@@ -27,7 +27,7 @@
       "permissions": [],
       "android": {
         "packageId": "dk.qlerup.flipclock",
-        "versionCode": 122,
+        "versionCode": 123,
         "minSdk": 26,
         "signerSha256": "a2ffc4fd3545404750bd482b0332a30727e581dc70fd4f0cc6d34b22837f1fc8"
       },
@@ -117,9 +117,9 @@
         ]
       },
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.2.2/app.apk",
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.2.3/app.apk",
         "size": 1619225,
-        "sha256": "e60b428c8c358ca29bba10d76c07cea6cec7a7d0ddabe7bb4a75677e9c96c801"
+        "sha256": "00a334c70f50bf8b39548e3372b5c91191da2054aeb51fadaadf35fa41594167"
       },
       "icon": {
         "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.0.0/icon.png",
