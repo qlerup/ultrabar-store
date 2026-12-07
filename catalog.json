@@ -133,12 +133,12 @@
       "name": "Game Helper",
       "type": "corebar-app",
       "description": "A game-aware guide widget with an offline ROB RUN key directory and animated location maps.",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-game-helper/blob/21e5c63771563e7e0534801e691bdbcc50541ffc/AndroidManifest.xml",
+      "source": "https://github.com/qlerup/ultrabar-game-helper/blob/aae23a5adc8656c7b33071a3a001a29cab98f0e9/AndroidManifest.xml",
       "license": "Proprietary; unmodified official releases may be used",
       "compatibility": {
-        "minStudioVersion": "0.52.88",
+        "minStudioVersion": "0.52.90",
         "hostApi": 1,
         "models": [
           "CB01"
@@ -153,14 +153,14 @@
       "permissions": [],
       "android": {
         "packageId": "dk.qlerup.gamehelper",
-        "versionCode": 108,
+        "versionCode": 109,
         "minSdk": 26,
         "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
       },
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.8/app.apk",
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.9/app.apk",
         "size": 292443,
-        "sha256": "70542a8570e58a67e7ce3f4589c8713750e5a27c030c859298bae060c91f31e4"
+        "sha256": "ad5ca69270f4f6795c37ff68142de3c62a778792296b8366877aa317700a8f0f"
       },
       "icon": {
         "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.6/icon.png",
