@@ -1,6 +1,6 @@
 # Game Helper
 
-A large Game Helper widget for CoreBAR. Tapping the tile unfolds the guide in the bar. Choose a color, district, location and key for its equipment and room contents. Fold or swipe down to return. The tile shows Game running during a detected, enabled game session. Between sessions the tile shows “No game detected” and a shortcut to the ROB RUN key guide, including how many entries have maps.
+A large Game Helper widget for CoreBAR. Tapping the tile unfolds the guide in the bar. Choose a color, district, location and key for its equipment and room contents. Fold or swipe down to return. The tile shows Game running during a detected, enabled game session. Between sessions the tile shows “No game detected” and an Open guide shortcut.
 
 ## Setup
 
