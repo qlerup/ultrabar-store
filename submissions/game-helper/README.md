@@ -4,7 +4,7 @@ A large Game Helper widget for CoreBAR. Tapping the tile unfolds the guide in th
 
 ## Setup
 
-1. Install Game Helper from UltraBar Store in Studio 0.52.88 or later, place the large widget and deploy. Replace the old Game Helper app shortcut when upgrading a profile created before this version.
+1. Install Game Helper from UltraBar Store in Studio 0.52.90 or later, place the large widget and deploy. Replace the old Game Helper app shortcut when upgrading a profile created before this version.
 2. For automatic display, install the matching [desktop monitor from the release](https://github.com/qlerup/ultrabar-game-helper/releases/latest) on the same PC and under the same user as Studio. Windows users extract the Windows ZIP and run `install-windows.ps1` in PowerShell. Ubuntu users extract the Linux ZIP and run `sh install-linux.sh` from its folder. Ubuntu requires Python 3 and adb (included as a Studio package dependency).
 3. Open Game Helper settings in Studio, enable the supported games you want and apply the changes to Core. All games start disabled.
 4. The monitor starts immediately and at desktop login. Every five seconds it checks supported process names. It also picks up an already-running game and retries when the selected CoreBAR is offline. Leaving the guide on Core does not reopen it repeatedly during the same game session.
@@ -26,3 +26,5 @@ Remove the Core app through the normal device app management flow. On Windows, r
 ## Build
 
 Run `python build.py` with a JDK, Android build tools, `ANDROID_BUILD_TOOLS`, `ANDROID_PLATFORM_JAR`, `GAME_HELPER_KEYSTORE` and `GAME_HELPER_KEY_PASSWORD`. The output is a signed APK. Windows monitor builds use PyInstaller with `--onefile --windowed --name GameHelperMonitor --add-data "assets/studio-games.json;assets" companion.py`. The Linux monitor uses only the Python standard library. Physical CoreBAR launch and Proton gameplay have not been tested for this release.
+
+Game Helper pauses the automatic Flip Clock HD screensaver (1.2.3 or later) while an enabled game is running. Tap a location map to widen it and zoom to the pin.
