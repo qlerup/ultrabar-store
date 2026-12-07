@@ -1,10 +1,10 @@
 # Game Helper
 
-A large ROB RUN widget for CoreBAR. Tapping the tile unfolds the guide in the bar. Choose a color, district, location and key for its equipment and room contents. Fold or swipe down to return. The tile shows Game running during a detected, enabled game session. Between sessions it shows the artwork and title.
+A large Game Helper widget for CoreBAR. Tapping the tile unfolds the guide in the bar. Choose a color, district, location and key for its equipment and room contents. Fold or swipe down to return. The tile shows Game running during a detected, enabled game session. Between sessions it shows the Game Helper controller icon.
 
 ## Setup
 
-1. Install Game Helper from UltraBar Store in Studio 0.52.87 or later, place the large widget and deploy. Replace the old Game Helper app shortcut when upgrading a profile created before this version.
+1. Install Game Helper from UltraBar Store in Studio 0.52.88 or later, place the large widget and deploy. Replace the old Game Helper app shortcut when upgrading a profile created before this version.
 2. For automatic display, install the matching [desktop monitor from the release](https://github.com/qlerup/ultrabar-game-helper/releases/latest) on the same PC and under the same user as Studio. Windows users extract the Windows ZIP and run `install-windows.ps1` in PowerShell. Ubuntu users extract the Linux ZIP and run `sh install-linux.sh` from its folder. Ubuntu requires Python 3 and adb (included as a Studio package dependency).
 3. Open Game Helper settings in Studio, enable the supported games you want and apply the changes to Core. All games start disabled.
 4. The monitor starts immediately and at desktop login. Every five seconds it checks supported process names. It also picks up an already-running game and retries when the selected CoreBAR is offline. Leaving the guide on Core does not reopen it repeatedly during the same game session.
@@ -13,9 +13,9 @@ Select keys manually. Automatic display requires the monitor and a reachable, au
 
 ## ROB RUN guides
 
-The six Room Keys cover the Downtown Gas Station (left room), Reef Hotel, Downtown Gun Shop, Downtown Pharmacy and the Downtown and Sunny Beach Convenience Stores. Prices are approximate inventory values. Counts apply to the selected room. Pack one Mini Drill per large safe and optionally a USB Hacking Tool for its computer. Game updates can change room contents.
+The catalog includes 13 room keys, 14 safe keys, four keycards and two ID cards. It also covers the Master Key, Yacht Key and both states of Deposit Box Keys. Choose a rarity group, district and building. A square map on the right marks the building. Tap to replay the slow zoom from all of Looty Bay. Multiple locks in one building share a pin. The key detail identifies the room or safe. Player bases and Fence trades have no unique building, and the full deposit set is exchanged outside the city at Lenny's Motel.
 
-Sources: [room-by-room key data](https://robrunwiki.com/en/guides/keys/), [Downtown and Sunny Beach location mapping](https://robrunstatus.com/guides/keys), [Gas Station walkthrough](https://tposegaming.com/rob-run-station/). Independent community app. The ROB RUN card uses its game icon from Steam (app 4262460). The game artwork belongs to its respective owners.
+Room contents and drill counts are from the [room guide](https://robrunwiki.com/en/guides/keys/). Locations and item types were checked against the [key directory](https://robrun-game.com/guides/keys), [item tables](https://robrun.wiki/systems/keys/) and [deposit set reference](https://robrungame.com/items/deposit-box-keys-deposit-box-1-cumulative/). The original schematic uses building positions from the [Looty Bay map](https://www.robrun.space/map/). Values are approximate base Fence offers. Sources checked 7 December 2026. Game artwork belongs to its respective owners.
 
 ## Permissions and removal
 

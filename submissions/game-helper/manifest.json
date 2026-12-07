@@ -3,13 +3,13 @@
   "id": "qlerup.core.game-helper",
   "name": "Game Helper",
   "type": "corebar-app",
-  "description": "A touch guide widget that unfolds in the Core bar. Pick a ROB RUN key by color and location to see equipment and room contents.",
-  "version": "1.0.5",
+  "description": "A game-aware guide widget with an offline ROB RUN key directory and animated location maps.",
+  "version": "1.0.6",
   "publisher": "qlerup",
-  "source": "https://github.com/qlerup/ultrabar-game-helper/blob/78a941ce0ca0f87f1876a124bea73f87fd06af2f/AndroidManifest.xml",
+  "source": "https://github.com/qlerup/ultrabar-game-helper/blob/a9c6926ab1173d379ec0b86e5dade6f5f5aa4a6a/AndroidManifest.xml",
   "license": "Proprietary; unmodified official releases may be used",
   "compatibility": {
-    "minStudioVersion": "0.52.87",
+    "minStudioVersion": "0.52.88",
     "hostApi": 1,
     "models": [
       "CB01"
@@ -24,17 +24,17 @@
   "permissions": [],
   "android": {
     "packageId": "dk.qlerup.gamehelper",
-    "versionCode": 105,
+    "versionCode": 106,
     "minSdk": 26,
     "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
   },
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.5/app.apk",
-    "size": 210211,
-    "sha256": "409778eb7dfc16543fb5e61bd93dd69e8a3bedbaab0b72e782d37cbf0620771c"
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.6/app.apk",
+    "size": 267785,
+    "sha256": "de443a7e650dfed2ebee7f10ab95a6ba5fa26f9e29a62b8531065a57af4645ad"
   },
   "icon": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.5/icon.png",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.6/icon.png",
     "size": 3383,
     "sha256": "d26be3214407f966d6cc732f728bbd9b899130b3703ebab767ec991a009f4c0a"
   },
@@ -76,7 +76,7 @@
                   260,
                   240
                 ],
-                "text": "ROB RUN",
+                "text": "Game Helper",
                 "font": 23,
                 "color": "#eef6f2",
                 "bold": true,
@@ -92,7 +92,7 @@
                   130,
                   120
                 ],
-                "text": "ROB RUN",
+                "text": "Game Helper",
                 "font": 13,
                 "color": "#eef6f2",
                 "bold": true,
@@ -108,7 +108,7 @@
                   1000,
                   1000
                 ],
-                "text": "ROB RUN",
+                "text": "Game Helper",
                 "size": 28,
                 "color": "#eef6f2"
               }
