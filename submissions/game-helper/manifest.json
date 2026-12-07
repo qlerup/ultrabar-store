@@ -4,9 +4,9 @@
   "name": "Game Helper",
   "type": "corebar-app",
   "description": "A game-aware guide widget with an offline ROB RUN key directory and animated location maps.",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "publisher": "qlerup",
-  "source": "https://github.com/qlerup/ultrabar-game-helper/blob/a9c6926ab1173d379ec0b86e5dade6f5f5aa4a6a/AndroidManifest.xml",
+  "source": "https://github.com/qlerup/ultrabar-game-helper/blob/ff929999bfb733c5bd8007fbb095e25fe144ede5/AndroidManifest.xml",
   "license": "Proprietary; unmodified official releases may be used",
   "compatibility": {
     "minStudioVersion": "0.52.88",
@@ -24,14 +24,14 @@
   "permissions": [],
   "android": {
     "packageId": "dk.qlerup.gamehelper",
-    "versionCode": 106,
+    "versionCode": 107,
     "minSdk": 26,
     "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
   },
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.6/app.apk",
-    "size": 267785,
-    "sha256": "de443a7e650dfed2ebee7f10ab95a6ba5fa26f9e29a62b8531065a57af4645ad"
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.7/app.apk",
+    "size": 300635,
+    "sha256": "aa82a39405e4dfe14669d77d00545e40857f8862a67080a629406729fcdc5440"
   },
   "icon": {
     "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.6/icon.png",
@@ -61,42 +61,230 @@
         "sizes": [
           "large"
         ],
-        "background": "#172126",
-        "accent": "#b5f2d5",
-        "textColor": "#eef6f2",
+        "background": "#191722",
+        "accent": "#ceb4fa",
+        "textColor": "#f5f0ff",
         "studio": {
           "api": 2,
           "layout": {
             "large": [
               {
+                "op": "rect",
+                "box": [
+                  18,
+                  19,
+                  32,
+                  24
+                ],
+                "color": "#ceb4fa",
+                "radius": 8
+              },
+              {
+                "op": "rect",
+                "box": [
+                  24,
+                  30,
+                  9,
+                  3
+                ],
+                "color": "#191722",
+                "radius": 1
+              },
+              {
+                "op": "rect",
+                "box": [
+                  27,
+                  27,
+                  3,
+                  9
+                ],
+                "color": "#191722",
+                "radius": 1
+              },
+              {
+                "op": "rect",
+                "box": [
+                  39,
+                  30,
+                  3,
+                  3
+                ],
+                "color": "#191722",
+                "radius": 1
+              },
+              {
+                "op": "rect",
+                "box": [
+                  43,
+                  26,
+                  3,
+                  3
+                ],
+                "color": "#191722",
+                "radius": 1
+              },
+              {
                 "op": "text",
                 "box": [
-                  0,
-                  0,
-                  260,
-                  240
+                  60,
+                  12,
+                  175,
+                  38
                 ],
                 "text": "Game Helper",
-                "font": 23,
-                "color": "#eef6f2",
-                "bold": true,
-                "align": "center"
+                "font": 19,
+                "color": "#f5f0ff",
+                "bold": true
+              },
+              {
+                "op": "rect",
+                "box": [
+                  18,
+                  58,
+                  224,
+                  1
+                ],
+                "color": "#443b50",
+                "radius": 0
+              },
+              {
+                "op": "text",
+                "box": [
+                  18,
+                  73,
+                  230,
+                  52
+                ],
+                "text": "No game detected",
+                "font": 25,
+                "color": "#f5f0ff",
+                "bold": true
+              },
+              {
+                "op": "rect",
+                "box": [
+                  12,
+                  143,
+                  236,
+                  85
+                ],
+                "color": "#302939",
+                "radius": 14
+              },
+              {
+                "op": "text",
+                "box": [
+                  24,
+                  152,
+                  195,
+                  32
+                ],
+                "text": "ROB RUN key guide",
+                "font": 19,
+                "color": "#ceb4fa",
+                "bold": true
+              },
+              {
+                "op": "text",
+                "box": [
+                  24,
+                  186,
+                  202,
+                  26
+                ],
+                "text": "37 entries · 34 with maps",
+                "font": 15,
+                "color": "#e1d8eb",
+                "bold": false
+              },
+              {
+                "op": "text",
+                "box": [
+                  222,
+                  152,
+                  20,
+                  32
+                ],
+                "text": "›",
+                "font": 24,
+                "color": "#ceb4fa",
+                "bold": true
               }
             ],
             "small": [
               {
-                "op": "text",
+                "op": "rect",
                 "box": [
                   0,
                   0,
                   130,
                   120
                 ],
+                "color": "#191722",
+                "radius": 0
+              },
+              {
+                "op": "text",
+                "box": [
+                  8,
+                  5,
+                  114,
+                  21
+                ],
                 "text": "Game Helper",
-                "font": 13,
-                "color": "#eef6f2",
-                "bold": true,
-                "align": "center"
+                "font": 12,
+                "color": "#ceb4fa",
+                "bold": true
+              },
+              {
+                "op": "text",
+                "box": [
+                  8,
+                  31,
+                  116,
+                  22
+                ],
+                "text": "No game detected",
+                "font": 12,
+                "color": "#f5f0ff",
+                "bold": true
+              },
+              {
+                "op": "rect",
+                "box": [
+                  4,
+                  66,
+                  122,
+                  48
+                ],
+                "color": "#302939",
+                "radius": 8
+              },
+              {
+                "op": "text",
+                "box": [
+                  9,
+                  69,
+                  114,
+                  22
+                ],
+                "text": "ROB RUN key guide",
+                "font": 11,
+                "color": "#ceb4fa",
+                "bold": true
+              },
+              {
+                "op": "text",
+                "box": [
+                  9,
+                  90,
+                  114,
+                  20
+                ],
+                "text": "37 entries",
+                "font": 10,
+                "color": "#f5f0ff",
+                "bold": false
               }
             ],
             "expanded": [
