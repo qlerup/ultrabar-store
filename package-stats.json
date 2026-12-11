@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1796976903,
+  "generatedAt": 1797016941,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
@@ -12,7 +12,7 @@
     "qlerup.core.game-helper": {
       "repository": "https://github.com/qlerup/ultrabar-game-helper",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.9/app.apk",
-      "downloads": 14,
+      "downloads": 15,
       "issues": 0,
       "stale": false
     },
