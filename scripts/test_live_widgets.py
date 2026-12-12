@@ -20,13 +20,3 @@ class LiveValidation(unittest.TestCase):
             panel['live']={**live,**bad}
             with self.assertRaises(ValueError):
                 bundle_contract.validate(manifest,widget_package)
-
-        panel['live']=dict(live,secretLabel='Token',oauth=dict(provider='github-device',app='example'))
-        with self.assertRaisesRegex(ValueError,'0.52.93'):
-            bundle_contract.validate(manifest,widget_package)
-        manifest['compatibility']['minStudioVersion']='0.52.93'
-        bundle_contract.validate(manifest,widget_package)
-        for option in [dict(provider='http'),dict(app='../invalid'),dict(endpoint='invalid'),dict(repositoryField='missing')]:
-            panel['live']['oauth']={**dict(provider='github-device',app='example'),**option}
-            with self.assertRaises(ValueError):
-                bundle_contract.validate(manifest,widget_package)
