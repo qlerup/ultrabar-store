@@ -483,11 +483,11 @@
       "id": "qlerup.core.github-repos",
       "name": "GitHub Repos",
       "description": "Track open issues and pull requests across your repositories. Tap to see five repositories at a time with stars and forks.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "type": "corebar-app",
       "license": "MIT",
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-github/blob/99e976e7389e2252945d27567cfa9f3f60328c62/AndroidManifest.xml",
+      "source": "https://github.com/qlerup/ultrabar-github/blob/75863dd4fbea5ad9d6626339337a3cfa543dc8c6/AndroidManifest.xml",
       "compatibility": {
         "models": [
           "CB01"
@@ -507,17 +507,17 @@
       ],
       "android": {
         "packageId": "dk.qlerup.githubwidget",
-        "versionCode": 100,
+        "versionCode": 110,
         "minSdk": 26,
         "signerSha256": "2a87f3e77627d5b4b91d2b7459a00e2e5aac51184fb3c0e00d1aea780ca70c54"
       },
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-github-repos-1.0.0/app.apk",
-        "size": 49692,
-        "sha256": "65d3f9667d3a891ff936782623f7e7307ad277548050b6e922ed01a4fa4c1e89"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-github-repos-1.1.0/app.apk",
+        "size": 70172,
+        "sha256": "e94724039c7d66dd6ab3b2e168b9904a80f592ab0732ff54ec1a3119a8f6151a"
       },
       "icon": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-github-repos-1.0.0/icon.png",
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-github-repos-1.1.0/icon.png",
         "size": 25077,
         "sha256": "abd361ba6bfdd21b6f64e9de8b714f21d47a7ff8d9a219acc1faf345c1b41ee4"
       },
@@ -536,25 +536,11 @@
               "api": 2,
               "live": {
                 "api": 1,
-                "secretLabel": "GitHub access token",
-                "interval": 120,
+                "interval": 30,
                 "expandedSlots": 5,
                 "pageSeconds": 10
               },
-              "settings": {
-                "api": 1,
-                "fields": [
-                  {
-                    "key": "repositories",
-                    "label": "Repository names",
-                    "type": "string",
-                    "default": "",
-                    "maxLength": 2048,
-                    "help": "Leave blank for all non-archived repositories you own. Separate names with commas."
-                  }
-                ]
-              },
-              "help": "Use a fine-grained GitHub token with read access to Issues and Pull requests. Core needs internet access.",
+              "help": "Sign in with the code displayed on Core. Open GitHub Repos on Core to manage your account and repositories.",
               "layout": {
                 "large": {
                   "elements": [
@@ -704,12 +690,57 @@
                     {
                       "op": "text",
                       "box": [
+                        30,
+                        190,
+                        940,
+                        180
+                      ],
+                      "text": "{values.live.data.notice}",
+                      "size": 24,
+                      "bold": true,
+                      "align": "center",
+                      "color": "#a2b3c9",
+                      "when": "values.live.data.notice"
+                    },
+                    {
+                      "op": "text",
+                      "box": [
+                        20,
+                        385,
+                        960,
+                        180
+                      ],
+                      "text": "{values.live.data.detail}",
+                      "size": 24,
+                      "bold": true,
+                      "align": "center",
+                      "color": "#f0f6fc",
+                      "when": "values.live.data.notice"
+                    },
+                    {
+                      "op": "text",
+                      "box": [
+                        35,
+                        600,
+                        930,
+                        235
+                      ],
+                      "text": "{values.live.data.code}",
+                      "size": 32,
+                      "bold": true,
+                      "align": "center",
+                      "color": "#62e6ab",
+                      "when": "values.live.data.notice"
+                    },
+                    {
+                      "op": "text",
+                      "box": [
                         25,
                         325,
                         950,
                         350
                       ],
-                      "text": "Connect in Studio",
+                      "text": "Open GitHub Repos",
                       "size": 24,
                       "bold": true,
                       "align": "center",
@@ -946,12 +977,57 @@
                     {
                       "op": "text",
                       "box": [
+                        30,
+                        190,
+                        940,
+                        180
+                      ],
+                      "text": "{values.live.data.notice}",
+                      "size": 13,
+                      "bold": true,
+                      "align": "center",
+                      "color": "#a2b3c9",
+                      "when": "values.live.data.notice"
+                    },
+                    {
+                      "op": "text",
+                      "box": [
+                        20,
+                        385,
+                        960,
+                        180
+                      ],
+                      "text": "{values.live.data.detail}",
+                      "size": 13,
+                      "bold": true,
+                      "align": "center",
+                      "color": "#f0f6fc",
+                      "when": "values.live.data.notice"
+                    },
+                    {
+                      "op": "text",
+                      "box": [
+                        35,
+                        600,
+                        930,
+                        235
+                      ],
+                      "text": "{values.live.data.code}",
+                      "size": 18,
+                      "bold": true,
+                      "align": "center",
+                      "color": "#62e6ab",
+                      "when": "values.live.data.notice"
+                    },
+                    {
+                      "op": "text",
+                      "box": [
                         25,
                         325,
                         950,
                         350
                       ],
-                      "text": "Connect in Studio",
+                      "text": "Open GitHub Repos",
                       "size": 13,
                       "bold": true,
                       "align": "center",
@@ -1300,12 +1376,57 @@
                   {
                     "op": "text",
                     "box": [
+                      30,
+                      190,
+                      940,
+                      180
+                    ],
+                    "text": "{values.live.data.notice}",
+                    "size": 30,
+                    "bold": true,
+                    "align": "center",
+                    "color": "#a2b3c9",
+                    "when": "values.live.data.notice"
+                  },
+                  {
+                    "op": "text",
+                    "box": [
+                      20,
+                      385,
+                      960,
+                      180
+                    ],
+                    "text": "{values.live.data.detail}",
+                    "size": 30,
+                    "bold": true,
+                    "align": "center",
+                    "color": "#f0f6fc",
+                    "when": "values.live.data.notice"
+                  },
+                  {
+                    "op": "text",
+                    "box": [
+                      35,
+                      600,
+                      930,
+                      235
+                    ],
+                    "text": "{values.live.data.code}",
+                    "size": 40,
+                    "bold": true,
+                    "align": "center",
+                    "color": "#62e6ab",
+                    "when": "values.live.data.notice"
+                  },
+                  {
+                    "op": "text",
+                    "box": [
                       25,
                       325,
                       950,
                       350
                     ],
-                    "text": "Connect in Studio",
+                    "text": "Open GitHub Repos",
                     "size": 30,
                     "bold": true,
                     "align": "center",
