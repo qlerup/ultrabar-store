@@ -5,6 +5,8 @@ For signed apps that supply live data to their own widgets, see [Live widget API
 The Store distributes reviewed widgets, Core apps and declarative presets for
 [UltraBar Studio](https://github.com/qlerup/ultrabar-studio).
 
+Studio 0.52.93 adds [GitHub device login and a repository picker](LIVE-WIDGETS.md#device-login-for-live-widgets) for signed app widgets.
+
 ## Install and use packages
 
 1. In Studio, open **App & Plugin Store** and install a compatible package.
