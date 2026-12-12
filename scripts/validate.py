@@ -187,6 +187,8 @@ def validate_tree(root,verify_assets=False,generated_catalog=False):
             raw=read(folder/filename,MAX_SIZE if kind=='corebar-app' else 128*1024)
             if kind=='corebar-widget':
                 widgets=widget_package(raw)
+                if any('live' in w.get('studio', {}) for w in widgets):
+                    raise ValueError('Live widgets require a signed companion APK.')
                 if any(w['kind']=='androidWidget' for w in widgets):raise ValueError('An Android widget requires its signed app package.')
             elif kind=='studio-plugin':plugin_templates(raw)
             else:

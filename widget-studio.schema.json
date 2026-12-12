@@ -270,6 +270,18 @@
         }
       }
     },
+    "live": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["api", "interval"],
+      "properties": {
+        "api": {"const": 1},
+        "interval": {"type": "integer", "minimum": 30, "maximum": 3600},
+        "expandedSlots": {"type": "integer", "minimum": 2, "maximum": 5},
+        "pageSeconds": {"type": "integer", "minimum": 3, "maximum": 120},
+        "secretLabel": {"type": "string", "minLength": 1, "maxLength": 80}
+      }
+    },
     "layout": {
       "type": "object",
       "additionalProperties": false,

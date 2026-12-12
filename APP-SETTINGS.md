@@ -1,5 +1,7 @@
 # Required Studio settings integration
 
+For signed apps that supply live data to their own widgets, see [Live widget API 1](LIVE-WIDGETS.md). Studio 0.52.92+ supports per-card settings, protected connections and expandable layouts on Windows and Ubuntu.
+
 Use this specification when an Android app exposes editable settings in Studio.
 Requires **Studio 0.45.0**, root-enabled CB01 ADB and **settings API 1**.
 Apps without Studio settings may omit the integration, but must say so in their

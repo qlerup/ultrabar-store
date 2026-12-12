@@ -83,6 +83,11 @@ def inspect(path, entry):
     if embedded and not manifest.returncode:
         try:bundle.validate_providers(manifest.stdout.decode('utf-8',errors='replace'),embedded,meta['packageId'])
         except ValueError as exc:issues.append(str(exc))
+    if embedded and any('live' in w.get('studio', {}) for w in embedded.get('widgets', [])) and not manifest.returncode:
+        spec=importlib.util.spec_from_file_location('trusted_live',Path(__file__).with_name('app_settings_contract.py'))
+        live=importlib.util.module_from_spec(spec);spec.loader.exec_module(live)
+        try:live.validate_receiver(manifest.stdout.decode('utf-8',errors='replace'),meta['packageId'],'StudioLiveReceiver')
+        except ValueError as exc:issues.append(str(exc))
     if contract and not manifest.returncode:
         try:contract.validate_receiver(manifest.stdout.decode('utf-8',errors='replace'),meta['packageId'])
         except ValueError as exc:issues.append(str(exc))

@@ -107,7 +107,7 @@ def inspect_apk(path,schema):
     except (OSError,KeyError,zipfile.BadZipFile,ValueError) as exc:
         raise ValueError('app.apk: missing or mismatched assets/studio-settings.json. Fix: package the exact reviewed settings schema in the APK assets and rebuild.') from exc
 
-def validate_receiver(xml,package_id):
+def validate_receiver(xml,package_id,receiver='StudioSettingsReceiver'):
     nodes=[];current=None;level=0
     for line in xml.splitlines():
         element=re.match(r'(\s*)E: ([\w-]+)',line)
@@ -119,6 +119,8 @@ def validate_receiver(xml,package_id):
         if match and current is not None:current[match[1]]=match[2]
     for node in nodes:
         name=re.match(r'"([^"]+)"',node.get('name',''))
-        if name and name[1] in ('.StudioSettingsReceiver',package_id+'.StudioSettingsReceiver'):
+        if name and name[1] in ('.'+receiver,package_id+'.'+receiver):
             if re.match(r'\(type 0x12\)0xffffffff\b',node.get('exported','')) and node.get('permission','').startswith('"android.permission.DUMP"') and not re.match(r'\(type 0x12\)0x0\b',node.get('enabled','')):return
+    if receiver == 'StudioLiveReceiver':
+        raise ValueError('Live API 1 requires an enabled exported .StudioLiveReceiver protected by android.permission.DUMP.')
     raise ValueError('AndroidManifest.xml: settings API 1 requires an enabled .StudioSettingsReceiver, exported=true and permission=android.permission.DUMP. Fix: copy the receiver declaration in APP-SETTINGS.md; arbitrary components/transports are not supported.')

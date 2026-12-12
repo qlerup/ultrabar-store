@@ -1,5 +1,7 @@
 # From your project to UltraBar Store: step-by-step guide
 
+For signed apps that supply live data to their own widgets, see [Live widget API 1](LIVE-WIDGETS.md). Studio 0.52.92+ supports per-card settings, protected connections and expandable layouts on Windows and Ubuntu.
+
 **Before building:** read [APP-SETTINGS.md](APP-SETTINGS.md) for the exact Studio
 integration requirements and [complete example](examples/settings-app). Android
 apps with editable Studio settings require settings API 1 and Studio 0.45+;
