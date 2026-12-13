@@ -75,13 +75,21 @@ def validate(descriptor, kind):
     if 'live' in descriptor:
         live = descriptor['live']
         if (kind != 'scene' or descriptor['api'] != 2 or 'layout' not in descriptor
-                or not isinstance(live, dict) or set(live) - {'api','interval','secretLabel','expandedSlots','pageSeconds'}
+                or not isinstance(live, dict) or set(live) - {'api','interval','secretLabel','expandedSlots','pageSeconds','desktop'}
                 or type(live.get('api')) is not int or live['api'] != 1):
             raise ValueError('Live API 1 requires a bundled scene layout.')
         for key, default, low, high in [('interval', None, 30, 3600), ('expandedSlots', 3, 2, 5), ('pageSeconds', 10, 3, 120)]:
             v = live.get(key, default)
             if type(v) is not int or not low <= v <= high:
                 raise ValueError('Invalid live widget ' + key)
+        if 'desktop' in live:
+            if 'secretLabel' in live:
+                raise ValueError('Choose a single live transport.')
+            spec=importlib.util.spec_from_file_location('trusted_desktop',Path(__file__).with_name('desktop_contract.py'))
+            module=importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(module)
+            validate_desktop=module.validate
+            validate_desktop(live['desktop'],descriptor.get('settings',{}).get('fields',[]))
         label = live.get('secretLabel', 'Secret')
         if not isinstance(label, str) or not 1 <= len(label.strip()) <= 80 or not label.isprintable():
             raise ValueError('Invalid connection label.')
