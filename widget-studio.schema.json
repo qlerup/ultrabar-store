@@ -279,6 +279,8 @@
         "interval": {"type": "integer", "minimum": 30, "maximum": 3600},
         "expandedSlots": {"type": "integer", "minimum": 2, "maximum": 5},
         "pageSeconds": {"type": "integer", "minimum": 3, "maximum": 120},
+        "swipe": {"type":"boolean"},
+        "changes": {"type":"object","minProperties":1,"maxProperties":4,"additionalProperties":{"type":"object","additionalProperties":false,"required":["metric","enabled"],"properties":{"metric":{"type":"string"},"enabled":{"type":"string"}}}},
         "desktop": {"type":"object","required":["clientId","deviceUrl","tokenUrl","verifyUrl","manageUrl","queryUrl","query","account","collection","name","metrics","sum","selection","sort","active","labels","pageSize"]},
         "secretLabel": {"type": "string", "minLength": 1, "maxLength": 80}
       }

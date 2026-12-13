@@ -1,6 +1,6 @@
 # UltraBar Store
 
-For standalone widgets with OAuth buttons and dynamic settings in Studio 0.52.93+, or signed apps that supply live data, see [Live widget API 1](LIVE-WIDGETS.md). Studio 0.52.92+ supports per-card settings, protected connections and expandable layouts on Windows and Ubuntu.
+For Core notification triggers and swipe paging in Studio 0.52.94+, standalone widgets with OAuth buttons and dynamic settings in Studio 0.52.93+, or signed apps that supply live data, see [Live widget API 1](LIVE-WIDGETS.md). Studio 0.52.92+ supports per-card settings, protected connections and expandable layouts on Windows and Ubuntu.
 
 The Store distributes reviewed widgets, Core apps and declarative presets for
 [UltraBar Studio](https://github.com/qlerup/ultrabar-studio).
