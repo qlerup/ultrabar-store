@@ -1,6 +1,6 @@
 {
   "repository": "qlerup/ultrabar-github",
-  "commit": "7a6240bdd44b2e0696dcc63c2ce184f2c4a7015f",
-  "release": "v1.2.0",
-  "type": "corebar-app"
+  "commit": "7b969ac763ad384baca7567893f5769ac5e86133",
+  "release": "v1.3.0",
+  "type": "corebar-widget"
 }
