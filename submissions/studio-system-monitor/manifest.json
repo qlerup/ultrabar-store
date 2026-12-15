@@ -3,12 +3,12 @@
   "id": "studio.system.widget",
   "name": "Studio System Monitor",
   "description": "Compact card shows CPU, RAM or GPU usage. Choose Large or Small and arrange the card in the CoreBAR preview.",
-  "version": "1.3.2",
+  "version": "1.4.0",
   "type": "corebar-widget",
   "license": "Proprietary; unmodified official releases may be used",
-  "source": "https://github.com/qlerup/studio-system-monitor/blob/5982cd26098aa0a75d84d19a21b92901659d5216/widget.json",
+  "source": "https://github.com/qlerup/studio-system-monitor/blob/ca8684fc81089d53f7bbce4c884d92f636d40de3/widget.json",
   "compatibility": {
-    "minStudioVersion": "0.52.23",
+    "minStudioVersion": "0.52.95",
     "hostApi": 1,
     "models": [
       "CB01"
@@ -23,12 +23,12 @@
   },
   "permissions": [],
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.3.2/widget.json",
-    "size": 5311,
-    "sha256": "034aa3d6cb24c54c6faa670b50c3e2214774fc1123adbb50173dbc047a707ee5"
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.4.0/widget.json",
+    "size": 7996,
+    "sha256": "1c9332a74763587d63a189cd16b3fb7274c661be2174e5d31471d04d43bc4b8d"
   },
   "icon": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.3.0/icon.png",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.4.0/icon.png",
     "size": 4975,
     "sha256": "546a82523597d51537bc88e6d2d3ea5f1e0eb24a7401b49f7ed79f2139a65764"
   },

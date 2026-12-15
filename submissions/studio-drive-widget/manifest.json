@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "id": "studio.drive.widget",
   "name": "Studio Drive Usage",
-  "description": "Compact card shows one drive and its usage. Choose Large or Small and arrange the card in the CoreBAR preview.",
-  "version": "1.3.2",
+  "description": "Show PC drive usage, free space and capacity. Pick a single drive or rotate between drive pages at your chosen interval.",
+  "version": "1.4.0",
   "type": "corebar-widget",
   "license": "Proprietary; unmodified official releases may be used",
-  "source": "https://github.com/qlerup/studio-drive-usage/blob/caa6971b30928b3afade1b6e4eed721c1330a507/widget.json",
+  "source": "https://github.com/qlerup/studio-drive-usage/blob/4fd6af706ce444f4d8e6a970c551fb1f7dcff722/widget.json",
   "compatibility": {
-    "minStudioVersion": "0.52.23",
+    "minStudioVersion": "0.52.95",
     "hostApi": 1,
     "models": [
       "CB01"
@@ -23,12 +23,12 @@
   },
   "permissions": [],
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.3.2/widget.json",
-    "size": 7465,
-    "sha256": "ce4317c1b00bd7335cbc7ab247a39fb308ddef8f7ad048a56454254c6df94c4f"
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.4.0/widget.json",
+    "size": 13546,
+    "sha256": "1c87c71dfc09abe0c36f31748846ba3b9941dc3141e14b1caab37e4e20a75d3f"
   },
   "icon": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.3.0/icon.png",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.4.0/icon.png",
     "size": 19568,
     "sha256": "eae058e43679f58a59bea91d743069609b2a4152030c36aa3d9ebc1ab0a05836"
   },
