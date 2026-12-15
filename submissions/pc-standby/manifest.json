@@ -3,13 +3,13 @@
   "id": "qlerup.core.pc-standby",
   "name": "PC Standby",
   "description": "Follow Studio standby and restore Wi-Fi and wireless ADB on the paired Core after a connection loss.",
-  "version": "1.1.12",
+  "version": "1.2.0",
   "type": "corebar-app",
   "publisher": "qlerup",
-  "source": "https://github.com/qlerup/ultrabar-core-standby/blob/8d5bb4caf8d1162559c81de0460c9a180857573b/AndroidManifest.xml",
+  "source": "https://github.com/qlerup/ultrabar-core-standby/blob/6824664d9cc0f0e7a2ce8c672f990a430cb55d87/AndroidManifest.xml",
   "license": "Proprietary; unmodified official releases may be used",
   "compatibility": {
-    "minStudioVersion": "0.52.26",
+    "minStudioVersion": "0.52.95",
     "hostApi": 1,
     "models": [
       "CB01"
@@ -32,18 +32,25 @@
   ],
   "android": {
     "packageId": "dk.qlerup.corestandby",
-    "versionCode": 122,
+    "versionCode": 123,
     "minSdk": 26,
     "signerSha256": "d336c808d454d6d9737e9663a1514da3c21ae572f605916cc3972ce49290c8ea"
   },
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.1.12/app.apk",
-    "size": 33389,
-    "sha256": "166dd84f96a8a4cdc379bea76f335007e08c507575dd778ef64b6f9b95a9e626"
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.2.0/app.apk",
+    "size": 33461,
+    "sha256": "2524c8c849b7bf2eb829ee068620982157b04bb0c3f91a0e536ec71a584a0865"
   },
   "icon": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.0.0/icon.png",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.2.0/icon.png",
     "size": 6800,
     "sha256": "c45249fb83ffdebfef5f71d59970988d40de9776c6bf227ebe20ad1b82050385"
+  },
+  "desktop": {
+    "api": 1,
+    "help": "Deploy pairs Core with this PC. Core sleeps after three missed replies and wakes when Studio reconnects. Remove the app from all profiles and Background apps, then deploy to turn off monitoring.",
+    "presence": {
+      "reconnectSeconds": 5
+    }
   }
 }
