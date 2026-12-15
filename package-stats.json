@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797366053,
+  "generatedAt": 1797366439,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
@@ -60,8 +60,8 @@
     },
     "studio.photo.slideshow": {
       "repository": "https://github.com/qlerup/ultrabar-photo-slideshow",
-      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-photo-slideshow-1.0.2/widget.json",
-      "downloads": 77,
+      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-photo-slideshow-1.1.0/widget.json",
+      "downloads": 0,
       "issues": 0,
       "stale": false
     },
