@@ -132,13 +132,13 @@
       "id": "qlerup.core.game-helper",
       "name": "Game Helper",
       "type": "corebar-app",
-      "description": "A game-aware guide widget with an offline ROB RUN key directory and animated location maps.",
-      "version": "1.0.9",
+      "description": "Browse the guide on Core and optionally detect supported games from Studio. No separate desktop monitor is required.",
+      "version": "1.1.0",
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-game-helper/blob/aae23a5adc8656c7b33071a3a001a29cab98f0e9/AndroidManifest.xml",
+      "source": "https://github.com/qlerup/ultrabar-game-helper/blob/00328c109aef23ea3db3fdfe744889c0da0644f4/AndroidManifest.xml",
       "license": "Proprietary; unmodified official releases may be used",
       "compatibility": {
-        "minStudioVersion": "0.52.90",
+        "minStudioVersion": "0.52.95",
         "hostApi": 1,
         "models": [
           "CB01"
@@ -153,17 +153,17 @@
       "permissions": [],
       "android": {
         "packageId": "dk.qlerup.gamehelper",
-        "versionCode": 109,
+        "versionCode": 110,
         "minSdk": 26,
         "signerSha256": "99338a71b86d62329da0c7df27f7f74844b126540952277e5988b9689559523b"
       },
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.9/app.apk",
-        "size": 292443,
-        "sha256": "ad5ca69270f4f6795c37ff68142de3c62a778792296b8366877aa317700a8f0f"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.1.0/app.apk",
+        "size": 292515,
+        "sha256": "9a775867e7632ef25824fc9538a18d5055582953d813ecd535364c80bc03258b"
       },
       "icon": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.6/icon.png",
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.1.0/icon.png",
         "size": 3383,
         "sha256": "d26be3214407f966d6cc732f728bbd9b899130b3703ebab767ec991a009f4c0a"
       },
@@ -476,6 +476,16 @@
             }
           }
         ]
+      },
+      "desktop": {
+        "api": 1,
+        "help": "Enable the games to detect on this PC and deploy the card. Keep Studio connected. The guide is always available manually.",
+        "activity": {
+          "intervalSeconds": 5,
+          "bindings": {
+            "rob_run": "ROB RUN.exe"
+          }
+        }
       }
     },
     {
