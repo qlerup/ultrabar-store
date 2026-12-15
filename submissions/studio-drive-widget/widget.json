@@ -11,7 +11,7 @@
       "accent": "#94d9bb",
       "studio": {
         "api": 2,
-        "help": "All drives shows two drives at a time and rotates to the next pair every six seconds on Core. The editor preview shows the first pair. Values describe this PC.",
+        "help": "All drives rotates through pairs on a large card and individual drives on a small card. Set the interval for this card below.",
         "sources": {
           "drive": "pc.drives"
         },
@@ -30,6 +30,15 @@
               "type": "string",
               "maxLength": 128,
               "default": "all"
+            },
+            {
+              "key": "interval",
+              "type": "integer",
+              "label": "Seconds per drive page",
+              "min": 3,
+              "max": 60,
+              "step": 1,
+              "default": 6
             },
             {
               "key": "background",
@@ -279,6 +288,240 @@
               "radius": 3
             }
           ]
+        },
+        "program": {
+          "api": 1,
+          "pc": {
+            "drives": {
+              "intervalSeconds": "$interval",
+              "large": 2,
+              "small": 1,
+              "allLabel": "All drives"
+            },
+            "values": [
+              [
+                "title",
+                "@card.title"
+              ],
+              [
+                "paired",
+                [
+                  "not",
+                  [
+                    "not",
+                    "@page.1"
+                  ]
+                ]
+              ],
+              [
+                "source",
+                [
+                  "first",
+                  "@page.0.name",
+                  "Drive unavailable"
+                ]
+              ],
+              [
+                "usage",
+                "@page.0.percent"
+              ],
+              [
+                "value",
+                [
+                  "if",
+                  [
+                    "number",
+                    "@values.usage"
+                  ],
+                  [
+                    "concat",
+                    [
+                      "round",
+                      "@values.usage"
+                    ],
+                    "%"
+                  ],
+                  "\u2014"
+                ]
+              ],
+              [
+                "detail",
+                [
+                  "if",
+                  [
+                    "all",
+                    [
+                      "number",
+                      "@page.0.used_gb"
+                    ],
+                    [
+                      "number",
+                      "@page.0.total_gb"
+                    ]
+                  ],
+                  [
+                    "concat",
+                    [
+                      "fixed",
+                      "@page.0.used_gb",
+                      1
+                    ],
+                    " / ",
+                    [
+                      "fixed",
+                      "@page.0.total_gb",
+                      1
+                    ],
+                    " GB"
+                  ],
+                  ""
+                ]
+              ],
+              [
+                "foot",
+                [
+                  "if",
+                  "@values.detail",
+                  [
+                    "concat",
+                    [
+                      "fixed",
+                      [
+                        "sub",
+                        "@page.0.total_gb",
+                        "@page.0.used_gb"
+                      ],
+                      1
+                    ],
+                    " GB free"
+                  ],
+                  ""
+                ]
+              ],
+              [
+                "one",
+                [
+                  "concat",
+                  "@page.0.name",
+                  "    ",
+                  [
+                    "if",
+                    [
+                      "number",
+                      "@page.0.percent"
+                    ],
+                    [
+                      "concat",
+                      [
+                        "round",
+                        "@page.0.percent"
+                      ],
+                      "%"
+                    ],
+                    "\u2014"
+                  ]
+                ]
+              ],
+              [
+                "oneDetail",
+                [
+                  "if",
+                  [
+                    "all",
+                    [
+                      "number",
+                      "@page.0.used_gb"
+                    ],
+                    [
+                      "number",
+                      "@page.0.total_gb"
+                    ]
+                  ],
+                  [
+                    "concat",
+                    [
+                      "fixed",
+                      "@page.0.used_gb",
+                      1
+                    ],
+                    " / ",
+                    [
+                      "fixed",
+                      "@page.0.total_gb",
+                      1
+                    ],
+                    " GB"
+                  ],
+                  ""
+                ]
+              ],
+              [
+                "oneUsage",
+                "@page.0.percent"
+              ],
+              [
+                "two",
+                [
+                  "concat",
+                  "@page.1.name",
+                  "    ",
+                  [
+                    "if",
+                    [
+                      "number",
+                      "@page.1.percent"
+                    ],
+                    [
+                      "concat",
+                      [
+                        "round",
+                        "@page.1.percent"
+                      ],
+                      "%"
+                    ],
+                    "\u2014"
+                  ]
+                ]
+              ],
+              [
+                "twoDetail",
+                [
+                  "if",
+                  [
+                    "all",
+                    [
+                      "number",
+                      "@page.1.used_gb"
+                    ],
+                    [
+                      "number",
+                      "@page.1.total_gb"
+                    ]
+                  ],
+                  [
+                    "concat",
+                    [
+                      "fixed",
+                      "@page.1.used_gb",
+                      1
+                    ],
+                    " / ",
+                    [
+                      "fixed",
+                      "@page.1.total_gb",
+                      1
+                    ],
+                    " GB"
+                  ],
+                  ""
+                ]
+              ],
+              [
+                "twoUsage",
+                "@page.1.percent"
+              ]
+            ]
+          }
         }
       },
       "sizes": [
