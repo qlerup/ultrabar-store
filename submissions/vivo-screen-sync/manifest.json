@@ -3,10 +3,10 @@
   "id": "studio.vivo.screensync",
   "name": "Vivo Screen Sync",
   "description": "Keep VivoCube screens in sync with Core. Read and edit settings through Studio settings API 1. Requires root ADB and existing approved Studio bridge authorization.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "corebar-app",
   "license": "Proprietary; unmodified official releases may be used",
-  "source": "https://github.com/qlerup/vivo-screen-sync/blob/5528188b92506cf28c6ad385cf44cb3250f7ad9e/AndroidManifest.xml",
+  "source": "https://github.com/qlerup/vivo-screen-sync/blob/e95dcb90d2d081f0775c588f2bf98eed8a4e5d29/AndroidManifest.xml",
   "compatibility": {
     "minStudioVersion": "0.45.0",
     "hostApi": 1,
@@ -29,17 +29,17 @@
   ],
   "android": {
     "packageId": "dk.ultrabarx.screensync",
-    "versionCode": 110,
+    "versionCode": 111,
     "minSdk": 26,
     "signerSha256": "6b663d4525f5a8f192df55e4548582e96c52188809cc76123e2e7dbd44ebff1f"
   },
   "artifact": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-vivo-screen-sync-1.1.0/app.apk",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-vivo-screen-sync-1.1.1/app.apk",
     "size": 29222,
-    "sha256": "32e9c356c406743dd12fb37ea740361ed89e91666b80fc85a4be48e919f7d3db"
+    "sha256": "3ccfbe4477ddc1338687e5a0409fcbacf4c4ba90a4e96fdd3d3f425d6d532d0b"
   },
   "icon": {
-    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-vivo-screen-sync-1.1.0/icon.png",
+    "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-vivo-screen-sync-1.1.1/icon.png",
     "size": 12606,
     "sha256": "96bf23ff9d3478ff81c1d7c6b148414d01da1d165c251b1af107488248ad5001"
   },
