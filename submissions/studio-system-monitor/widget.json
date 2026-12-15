@@ -205,6 +205,111 @@
               "radius": 3
             }
           ]
+        },
+        "program": {
+          "api": 1,
+          "pc": {
+            "values": [
+              [
+                "title",
+                "@card.title"
+              ],
+              [
+                "source",
+                [
+                  "match",
+                  "@settings.kind",
+                  "cpu",
+                  "CPU",
+                  "gpu",
+                  "GPU",
+                  "memory",
+                  "RAM",
+                  "\u2014"
+                ]
+              ],
+              [
+                "usage",
+                [
+                  "match",
+                  "@settings.kind",
+                  "gpu",
+                  "@metrics.gpu.usage",
+                  "memory",
+                  "@metrics.memory",
+                  "@metrics.cpu"
+                ]
+              ],
+              [
+                "value",
+                [
+                  "if",
+                  [
+                    "number",
+                    "@values.usage"
+                  ],
+                  [
+                    "concat",
+                    [
+                      "round",
+                      "@values.usage"
+                    ],
+                    "%"
+                  ],
+                  "\u2014"
+                ]
+              ],
+              [
+                "detail",
+                [
+                  "match",
+                  "@settings.kind",
+                  "gpu",
+                  [
+                    "first",
+                    "@metrics.gpu.name",
+                    "Sensor unavailable"
+                  ],
+                  "memory",
+                  [
+                    "if",
+                    [
+                      "all",
+                      [
+                        "number",
+                        "@metrics.memory_used_gb"
+                      ],
+                      [
+                        "number",
+                        "@metrics.memory_total_gb"
+                      ]
+                    ],
+                    [
+                      "concat",
+                      [
+                        "fixed",
+                        "@metrics.memory_used_gb",
+                        1
+                      ],
+                      " / ",
+                      [
+                        "fixed",
+                        "@metrics.memory_total_gb",
+                        1
+                      ],
+                      " GB"
+                    ],
+                    "PC usage"
+                  ],
+                  "PC usage"
+                ]
+              ],
+              [
+                "foot",
+                ""
+              ]
+            ]
+          }
         }
       },
       "sizes": [
