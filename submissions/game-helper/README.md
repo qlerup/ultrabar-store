@@ -4,12 +4,11 @@ A large Game Helper widget for CoreBAR. Tapping the tile unfolds the guide in th
 
 ## Setup
 
-1. Install Game Helper from UltraBar Store in Studio 0.52.90 or later, place the large widget and deploy. Replace the old Game Helper app shortcut when upgrading a profile created before this version.
-2. For automatic display, install the matching [desktop monitor from the release](https://github.com/qlerup/ultrabar-game-helper/releases/latest) on the same PC and under the same user as Studio. Windows users extract the Windows ZIP and run `install-windows.ps1` in PowerShell. Ubuntu users extract the Linux ZIP and run `sh install-linux.sh` from its folder. Ubuntu requires Python 3 and adb (included as a Studio package dependency).
-3. Open Game Helper settings in Studio, enable the supported games you want and apply the changes to Core. All games start disabled.
-4. The monitor starts immediately and at desktop login. Every five seconds it checks supported process names. It also picks up an already-running game and retries when the selected CoreBAR is offline. Leaving the guide on Core does not reopen it repeatedly during the same game session.
+1. Install Game Helper from UltraBar Store in Studio 0.52.95 or later on Windows or Ubuntu. Place the widget on Core. This single package includes the desktop activity rules, settings, Core app and guide widget.
+2. Select the card and choose which games Studio may detect. All games start disabled. Choose **Deploy to Core** to install and apply the settings. Keep Studio connected for detection. You can always open the guide manually.
+3. For enabled games, Studio compares local executable names every five seconds. On Proton, detection requires the game process to expose the supported name. Core receives a setting key and a running flag. When status updates stop, the active session expires after 30 seconds.
 
-Select keys manually. Automatic display requires the monitor and a reachable, authorized CoreBAR. If multiple supported games are open, the monitor keeps the current game while it is running. On Proton, detection requires the game process to expose its supported executable name.
+If upgrading from a version that used a separate desktop monitor, stop the old helper and remove its login entry to avoid duplicate updates. On Windows this is **UltraBar Game Helper** in Startup and GameHelperMonitor in Task Manager. On Ubuntu remove the old autostart entry at `~/.config/autostart/ultrabar-game-helper.desktop` and sign out. No second installer is needed. Existing game preferences and the widget ID are retained.
 
 ## ROB RUN guides
 
@@ -19,12 +18,12 @@ Room contents and drill counts are from the [room guide](https://robrunwiki.com/
 
 ## Permissions and removal
 
-The Core APK requests zero Android permissions. Guide data is packaged offline. The monitor compares process names locally and sends only the selected game ID to Game Helper on the CoreBAR saved in Studio. It does not inspect inventory, game memory or screenshots.
+The Core APK requests zero Android permissions. Guide data is packaged offline. The activity receiver requires Android's DUMP permission from the sender and rechecks the game's enabled setting. Studio does not send process lists, paths, command lines or screen contents.
 
-Remove the Core app through the normal device app management flow. On Windows, remove the **UltraBar Game Helper** login entry, exit GameHelperMonitor and remove its folder under LocalAppData. On Linux, remove the autostart entry `ultrabar-game-helper.desktop` and the installed monitor folder `~/.local/share/ultrabar-game-helper`, then sign out. Re-run the installer from a later desktop release to update the monitor. On Linux, log out and back in after upgrading an already running monitor.
+To stop detection, disable the game setting and deploy. To remove the app, remove the card and its Background apps entry and deploy before uninstalling it through the device's app manager.
 
 ## Build
 
-Run `python build.py` with a JDK, Android build tools, `ANDROID_BUILD_TOOLS`, `ANDROID_PLATFORM_JAR`, `GAME_HELPER_KEYSTORE` and `GAME_HELPER_KEY_PASSWORD`. The output is a signed APK. Windows monitor builds use PyInstaller with `--onefile --windowed --name GameHelperMonitor --add-data "assets/studio-games.json;assets" companion.py`. The Linux monitor uses only the Python standard library. Physical CoreBAR launch and Proton gameplay have not been tested for this release.
+Run `python build.py` with a JDK, Node.js, Android build tools, `ANDROID_BUILD_TOOLS`, `ANDROID_PLATFORM_JAR`, `GAME_HELPER_KEYSTORE` and `GAME_HELPER_KEY_PASSWORD`. The output is a signed APK with the desktop rules in `assets/studio-desktop.json`. The older companion scripts are retained for legacy versions only. Physical CoreBAR and Proton gameplay have not been tested for this release.
 
 Game Helper pauses the automatic Flip Clock HD screensaver (1.2.3 or later) while an enabled game is running. Tap a location map to widen it and zoom to the pin.
