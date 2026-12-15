@@ -5,13 +5,21 @@ def manifest_issues(manifest):
     def problem(field,message,fix):errors.append(f'manifest.json / {field}: {message} Fix: {fix}')
     if not isinstance(manifest,dict):return ['manifest.json: Expected a JSON object. Fix: copy a manifest example and fill its fields.']
     required={'schemaVersion','id','name','description','version','type','publisher','license','source','compatibility','permissions'}
-    allowed=required|{'artifact','icon','android','settings','bundledWidgets'}
+    allowed=required|{'artifact','icon','android','settings','bundledWidgets','desktop'}
     for field in sorted(required-set(manifest)):problem(field,'Required field is missing.','Add '+field+' using CONTRIBUTING.md and manifest.schema.json.')
     for field in sorted(set(manifest)-allowed):problem(field,'Studio does not support this manifest field.','Remove it; custom settings, scripts and provisioning need a supported Studio integration, not extra manifest fields.')
     if type(manifest.get('schemaVersion')) is not int or manifest.get('schemaVersion')!=1:problem('schemaVersion','Unsupported manifest version.','Set schemaVersion to the integer 1.')
     for field in ('id','name','description','version','type','publisher','license','source'):
         if field in manifest and (not isinstance(manifest[field],str) or not manifest[field].strip()):problem(field,'Expected non-empty text.','Supply a non-empty string.')
     kind=manifest.get('type')
+    if 'desktop' in manifest:
+        try:
+            import importlib.util
+            from pathlib import Path
+            spec=importlib.util.spec_from_file_location('trusted_program_contract',Path(__file__).with_name('program_contract.py'))
+            contract=importlib.util.module_from_spec(spec);spec.loader.exec_module(contract)
+            contract.validate_desktop(manifest)
+        except (ValueError,TypeError,AttributeError,KeyError) as exc:problem('desktop',str(exc),'See PACKAGE-PROGRAMS.md.')
     if 'settings' in manifest:
         try:
             import importlib.util
@@ -65,4 +73,5 @@ def required_files(folder,manifest):
     files=['README.md','LICENSE','icon.png']+{'corebar-app':['app.apk','source.zip'],'corebar-widget':['widget.json'],'studio-plugin':['plugin.json']}.get(kind,[])
     if isinstance(manifest,dict) and 'bundledWidgets' in manifest:files.append('widget.json')
     if isinstance(manifest,dict) and 'settings' in manifest:files.append('studio-settings.json')
+    if isinstance(manifest,dict) and 'desktop' in manifest:files.append('studio-desktop.json')
     return [f'{name}: Required file is missing or a symlink. Fix: include the exact release file in this submission folder; see CONTRIBUTING.md.' for name in files if (folder/name).is_symlink() or not (folder/name).is_file()]

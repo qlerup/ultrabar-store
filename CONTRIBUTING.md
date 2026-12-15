@@ -1,5 +1,7 @@
 # Publish or update an UltraBar Store package
 
+See [One package for the PC and Core](PACKAGE-PROGRAMS.md) for Studio 0.52.95+ calculations, keyframe animations, provider controls and signed desktop activity rules.
+
 **Bambu liquid widgets:** the fixed `bambu` kind and per-widget display/expansion
 fields require reviewed Studio 0.46+. See [BAMBU-WIDGETS.md](BAMBU-WIDGETS.md).
 Submit one corebar-app package with a bundled native widget descriptor; app and

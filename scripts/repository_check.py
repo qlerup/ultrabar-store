@@ -110,6 +110,7 @@ def run(root,trusted,pr):
    files={k:v for k,v in FILES.items() if k!='widget.json'}
    if kind!='corebar-app':files['widget.json' if kind=='corebar-widget' else 'plugin.json']=128*1024
    if manifest.get('settings'):files['studio-settings.json']=32768
+   if manifest.get('desktop'):files['studio-desktop.json']=8192
    if manifest.get('bundledWidgets'):files['widget.json']=128*1024
    for name,limit in files.items():
     file=folder/name

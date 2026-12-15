@@ -89,7 +89,11 @@ def inspect(path, entry):
         try:live.validate_receiver(manifest.stdout.decode('utf-8',errors='replace'),meta['packageId'],'StudioLiveReceiver')
         except ValueError as exc:issues.append(str(exc))
     if contract and not manifest.returncode:
-        try:contract.validate_receiver(manifest.stdout.decode('utf-8',errors='replace'),meta['packageId'])
+        try:
+            xml = manifest.stdout.decode('utf-8',errors='replace')
+            contract.validate_receiver(xml,meta['packageId'])
+            if 'activity' in entry.get('desktop', {}):
+                contract.validate_receiver(xml,meta['packageId'],'StudioActivityReceiver')
         except ValueError as exc:issues.append(str(exc))
     result=subprocess.run(['java','-jar',str(root/'lib/apksigner.jar'),'verify','--verbose','--print-certs',str(path)],capture_output=True,timeout=30)
     output=result.stdout.decode(errors='replace').replace('\r\n','\n')

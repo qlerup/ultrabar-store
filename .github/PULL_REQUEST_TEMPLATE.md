@@ -44,6 +44,8 @@ Describe features, fixes, settings compatibility and hardware requirements.
 Settings tested (current-value read, every field, invalid values, apply/confirmation,
 restart persistence, upgrade/data preservation, timeout/error):
 
+For signed desktop rules, include the identical studio-desktop.json in the source, submission, APK assets and manifest.desktop. Describe opt-in, deactivation and any connected-device testing.
+
 Special setup/provisioning required (or none):
 
 State explicitly whether this release was tested on physical Core and on which firmware.

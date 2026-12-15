@@ -31,6 +31,51 @@
         2
       ]
     },
+    "program": {
+      "type": "object",
+      "description": "Package program API 1. See PACKAGE-PROGRAMS.md and scripts/program_contract.py.",
+      "additionalProperties": false,
+      "required": [
+        "api",
+        "pc"
+      ],
+      "properties": {
+        "api": {
+          "const": 1
+        },
+        "pc": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": false,
+          "properties": {
+            "values": {
+              "type": "array"
+            },
+            "album": {
+              "type": "object"
+            },
+            "drives": {
+              "type": "object"
+            },
+            "entityPicker": {
+              "type": "object"
+            }
+          }
+        },
+        "core": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "sequence": {
+              "type": "object"
+            },
+            "feedback": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
     "settings": {
       "$ref": "settings.schema.json"
     },
