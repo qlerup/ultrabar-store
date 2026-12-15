@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797366758,
+  "generatedAt": 1797366838,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
@@ -11,8 +11,8 @@
     },
     "qlerup.core.game-helper": {
       "repository": "https://github.com/qlerup/ultrabar-game-helper",
-      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.0.9/app.apk",
-      "downloads": 53,
+      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.1.0/app.apk",
+      "downloads": 3,
       "issues": 0,
       "stale": false
     },
@@ -33,7 +33,7 @@
     "studio.bambu": {
       "repository": "https://github.com/qlerup/ultrabar-bambu",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-bambu-2.9.0/widget.json",
-      "downloads": 0,
+      "downloads": 3,
       "issues": 0,
       "stale": false
     },
@@ -47,28 +47,28 @@
     "studio.drive.widget": {
       "repository": "https://github.com/qlerup/studio-drive-usage",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.4.0/widget.json",
-      "downloads": 0,
+      "downloads": 6,
       "issues": 0,
       "stale": false
     },
     "studio.home-assistant": {
       "repository": "https://github.com/qlerup/Home-Assistent-Sync",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.2.0/widget.json",
-      "downloads": 0,
+      "downloads": 9,
       "issues": 0,
       "stale": false
     },
     "studio.photo.slideshow": {
       "repository": "https://github.com/qlerup/ultrabar-photo-slideshow",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-photo-slideshow-1.1.0/widget.json",
-      "downloads": 0,
+      "downloads": 11,
       "issues": 0,
       "stale": false
     },
     "studio.system.widget": {
       "repository": "https://github.com/qlerup/studio-system-monitor",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.4.0/widget.json",
-      "downloads": 0,
+      "downloads": 4,
       "issues": 0,
       "stale": false
     },
