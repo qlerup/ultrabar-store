@@ -27,10 +27,166 @@
               "type": "string",
               "default": "",
               "maxLength": 2048,
-              "help": "Choose up to 30 photos. Keep Studio connected to stream them in the order shown."
+              "help": "Choose up to 30 photos. Set the order and transition under Playback."
+            },
+            {
+              "key": "transition",
+              "label": "Transition",
+              "type": "choice",
+              "default": "crossfade",
+              "options": [
+                {
+                  "value": "crossfade",
+                  "label": "Crossfade"
+                },
+                {
+                  "value": "push",
+                  "label": "Slide left"
+                },
+                {
+                  "value": "instant",
+                  "label": "Instant"
+                }
+              ]
+            },
+            {
+              "key": "interval",
+              "label": "Seconds per photo",
+              "type": "integer",
+              "default": 6,
+              "min": 3,
+              "max": 300,
+              "step": 1
+            },
+            {
+              "key": "fit",
+              "label": "Photo size",
+              "type": "choice",
+              "default": "cover",
+              "options": [
+                {
+                  "value": "cover",
+                  "label": "Fill card"
+                },
+                {
+                  "value": "contain",
+                  "label": "Fit entire photo"
+                }
+              ]
+            },
+            {
+              "key": "order",
+              "label": "Playback order",
+              "type": "choice",
+              "default": "listed",
+              "options": [
+                {
+                  "value": "listed",
+                  "label": "In order"
+                },
+                {
+                  "value": "reverse",
+                  "label": "Reverse"
+                }
+              ]
+            }
+          ],
+          "tabs": [
+            {
+              "id": "album",
+              "label": "Album",
+              "fields": [
+                "photos"
+              ]
+            },
+            {
+              "id": "playback",
+              "label": "Playback",
+              "fields": [
+                "transition",
+                "interval",
+                "fit",
+                "order"
+              ]
             }
           ]
-        }
+        },
+        "program": {
+          "api": 1,
+          "pc": {
+            "album": {
+              "fit": "$fit",
+              "order": "$order",
+              "removeLabel": "Remove photo"
+            }
+          },
+          "core": {
+            "sequence": {
+              "intervalSeconds": "$interval",
+              "effect": "$transition",
+              "effects": {
+                "crossfade": {
+                  "durationMs": 800,
+                  "easing": "smooth",
+                  "incoming": [
+                    [
+                      0,
+                      0,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      0,
+                      0
+                    ]
+                  ]
+                },
+                "push": {
+                  "durationMs": 650,
+                  "easing": "smooth",
+                  "incoming": [
+                    [
+                      0,
+                      1,
+                      1,
+                      1,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      0,
+                      0
+                    ]
+                  ],
+                  "outgoing": [
+                    [
+                      0,
+                      1,
+                      1,
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1,
+                      1,
+                      -1,
+                      0
+                    ]
+                  ]
+                },
+                "instant": null
+              }
+            }
+          }
+        },
+        "help": "Save and deploy to play this album on Core. Keep Studio connected to stream photos. A single photo stays still."
       }
     }
   ]
