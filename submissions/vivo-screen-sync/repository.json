@@ -1,6 +1,6 @@
 {
   "repository": "qlerup/vivo-screen-sync",
-  "commit": "5528188b92506cf28c6ad385cf44cb3250f7ad9e",
-  "release": "v1.1.0",
+  "commit": "e95dcb90d2d081f0775c588f2bf98eed8a4e5d29",
+  "release": "v1.1.1",
   "type": "corebar-app"
 }
