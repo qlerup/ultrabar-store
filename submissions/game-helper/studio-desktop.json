@@ -1,0 +1,10 @@
+{
+  "api": 1,
+  "help": "Enable the games to detect on this PC and deploy the card. Keep Studio connected. The guide is always available manually.",
+  "activity": {
+    "intervalSeconds": 5,
+    "bindings": {
+      "rob_run": "ROB RUN.exe"
+    }
+  }
+}
