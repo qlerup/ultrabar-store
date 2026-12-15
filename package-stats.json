@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797366838,
+  "generatedAt": 1797366897,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
@@ -25,8 +25,8 @@
     },
     "qlerup.core.pc-standby": {
       "repository": "https://github.com/qlerup/ultrabar-core-standby",
-      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.1.12/app.apk",
-      "downloads": 44,
+      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.2.0/app.apk",
+      "downloads": 3,
       "issues": 0,
       "stale": false
     },
