@@ -1,0 +1,25 @@
+# Soundboard for UltraBar X
+
+Tap the compact card to open eight named pads across five CoreBAR slots. Tap a pad to start or replace a clip. Stop ends the clip and keeps your microphone live. Swipe down to fold the card.
+
+![Expanded layout with example labels](https://raw.githubusercontent.com/qlerup/ultrabar-soundboard/v1.0.0/preview.png)
+
+## Setup
+
+1. Use [Studio 0.52.97 or later](https://github.com/qlerup/ultrabar-studio/releases) with a root-enabled CB01 running LineOS 1.0.9. On Windows install [VB-CABLE](https://vb-audio.com/Cable/) separately and restart Windows before starting Studio. Leave your normal Windows playback device on your headphones.
+2. Install Soundboard from the Store. For early testing, extract Soundboard-1.0.0.zip and use **Install from folder** in Studio. Local and Store packages have separate identities.
+3. Drag Soundboard onto CoreBAR and select it. Under **Mixer**, choose **CABLE Input** as the destination and optionally select your physical microphone. Choose your headphones to hear clips locally without voice monitoring. On Ubuntu use a configured virtual sink and its monitor source instead of VB-CABLE.
+4. Under **MP3 clips**, choose up to eight files, each up to 3 MB and 60 seconds. [Download the synthetic Big Burp sample](https://github.com/qlerup/ultrabar-soundboard/releases/download/v1.0.0/Big-Burp.mp3) for an optional test. Use **Colors** to customize the card. Save and Deploy.
+5. Keep Studio connected. In your chat program select **CABLE Output** as microphone. Start at low clip volume. Speech filters, automatic gain and push-to-talk may affect what others hear.
+
+## Privacy and removal
+
+The optional microphone starts routing after deployment while Studio is connected, even with the card folded or another profile selected. To disable it, set Microphone to Off and deploy again, or exit Studio completely. Muting the physical microphone alone does not mute clips. Select your normal microphone in chat when finished.
+
+Studio stores imported copies in its local audio directory. The profile includes clip names and references. No MP3 data is sent to Core. Core sends pad selections to Studio. No Android permissions, separate player or cloud service are required. Remove the card, deploy, then uninstall the package. Removing a pad does not delete cached files. Cards on the same destination share voice and monitor settings.
+
+## Source and verification
+
+Run python layout.py to regenerate widget.json. Run python preview.py with Pillow and the Studio workspace on PYTHONPATH to validate and render the artwork. Studio owns the generic audio implementation and offline tests in workspace/test_audio.py. The widget defines the controls, settings, gains, colors, hit regions and layout. The sample is synthetic and separate from the widget.
+
+The package was checked with the Studio renderer and simulated audio devices. Physical Core, VB-CABLE and chat playback remain unverified.

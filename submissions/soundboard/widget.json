@@ -1,0 +1,1109 @@
+{
+  "widgetApi": 1,
+  "runtime": "studio-native-v1",
+  "widgets": [
+    {
+      "id": "soundboard",
+      "name": "Soundboard",
+      "kind": "scene",
+      "studio": {
+        "api": 2,
+        "settings": {
+          "api": 1,
+          "fields": [
+            {
+              "key": "destination",
+              "label": "Send mix to",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "voice",
+              "label": "Microphone (optional)",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "headphones",
+              "label": "Hear clips locally (optional)",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "pad1",
+              "label": "Pad 1",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "pad2",
+              "label": "Pad 2",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "pad3",
+              "label": "Pad 3",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "pad4",
+              "label": "Pad 4",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "pad5",
+              "label": "Pad 5",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "pad6",
+              "label": "Pad 6",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "pad7",
+              "label": "Pad 7",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "pad8",
+              "label": "Pad 8",
+              "type": "string",
+              "default": "",
+              "maxLength": 128
+            },
+            {
+              "key": "micLevel",
+              "label": "Voice level (%)",
+              "type": "integer",
+              "default": 85,
+              "min": 0,
+              "max": 100,
+              "step": 1
+            },
+            {
+              "key": "clipLevel",
+              "label": "Clip level (%)",
+              "type": "integer",
+              "default": 65,
+              "min": 0,
+              "max": 100,
+              "step": 1
+            },
+            {
+              "key": "background",
+              "label": "Background",
+              "type": "color",
+              "default": "#101827"
+            },
+            {
+              "key": "textColor",
+              "label": "Textcolor",
+              "type": "color",
+              "default": "#F6FAFF"
+            },
+            {
+              "key": "accent",
+              "label": "Accent",
+              "type": "color",
+              "default": "#58E6C6"
+            }
+          ],
+          "tabs": [
+            {
+              "id": "mix",
+              "label": "Mixer",
+              "fields": [
+                "destination",
+                "voice",
+                "headphones",
+                "micLevel",
+                "clipLevel"
+              ]
+            },
+            {
+              "id": "sounds",
+              "label": "MP3 clips",
+              "fields": [
+                "pad1",
+                "pad2",
+                "pad3",
+                "pad4",
+                "pad5",
+                "pad6",
+                "pad7",
+                "pad8"
+              ]
+            },
+            {
+              "id": "theme",
+              "label": "Colors",
+              "fields": [
+                "background",
+                "textColor",
+                "accent"
+              ]
+            }
+          ]
+        },
+        "layout": {
+          "large": {
+            "elements": [
+              {
+                "op": "rect",
+                "box": [
+                  120,
+                  405,
+                  40,
+                  90
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  192,
+                  345,
+                  40,
+                  210
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  264,
+                  380,
+                  40,
+                  140
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  336,
+                  270,
+                  40,
+                  360
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  408,
+                  180,
+                  40,
+                  540
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  480,
+                  305,
+                  40,
+                  290
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  552,
+                  245,
+                  40,
+                  410
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  624,
+                  370,
+                  40,
+                  160
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  696,
+                  330,
+                  40,
+                  240
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  768,
+                  400,
+                  40,
+                  100
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  840,
+                  420,
+                  40,
+                  60
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "text",
+                "box": [
+                  60,
+                  754,
+                  880,
+                  165
+                ],
+                "text": "Soundboard",
+                "size": 24,
+                "bold": true,
+                "color": "$textColor",
+                "align": "center"
+              }
+            ]
+          },
+          "small": {
+            "elements": [
+              {
+                "op": "rect",
+                "box": [
+                  120,
+                  405,
+                  40,
+                  90
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  192,
+                  345,
+                  40,
+                  210
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  264,
+                  380,
+                  40,
+                  140
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  336,
+                  270,
+                  40,
+                  360
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  408,
+                  180,
+                  40,
+                  540
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  480,
+                  305,
+                  40,
+                  290
+                ],
+                "color": "$accent",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  552,
+                  245,
+                  40,
+                  410
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  624,
+                  370,
+                  40,
+                  160
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  696,
+                  330,
+                  40,
+                  240
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  768,
+                  400,
+                  40,
+                  100
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "rect",
+                "box": [
+                  840,
+                  420,
+                  40,
+                  60
+                ],
+                "color": "#AA97FF",
+                "radius": 6
+              },
+              {
+                "op": "text",
+                "box": [
+                  60,
+                  754,
+                  880,
+                  165
+                ],
+                "text": "Soundboard",
+                "size": 14,
+                "bold": true,
+                "color": "$textColor",
+                "align": "center"
+              }
+            ]
+          },
+          "expanded": [
+            {
+              "op": "rect",
+              "box": [
+                8,
+                35,
+                189,
+                448
+              ],
+              "color": "#222D42",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                20,
+                100,
+                28,
+                133
+              ],
+              "color": "$accent",
+              "radius": 7
+            },
+            {
+              "op": "text",
+              "box": [
+                20,
+                100,
+                28,
+                133
+              ],
+              "text": "01",
+              "size": 16,
+              "bold": true,
+              "color": "#121928",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                20,
+                245,
+                165,
+                182
+              ],
+              "text": "{settings.pad1}",
+              "size": 25,
+              "bold": true,
+              "color": "$textColor",
+              "when": "settings.pad1"
+            },
+            {
+              "op": "text",
+              "box": [
+                20,
+                245,
+                165,
+                182
+              ],
+              "text": "Empty",
+              "size": 20,
+              "bold": true,
+              "color": "#8594AC",
+              "unless": "settings.pad1"
+            },
+            {
+              "op": "rect",
+              "box": [
+                206,
+                35,
+                189,
+                448
+              ],
+              "color": "#222D42",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                218,
+                100,
+                28,
+                133
+              ],
+              "color": "$accent",
+              "radius": 7
+            },
+            {
+              "op": "text",
+              "box": [
+                218,
+                100,
+                28,
+                133
+              ],
+              "text": "02",
+              "size": 16,
+              "bold": true,
+              "color": "#121928",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                218,
+                245,
+                165,
+                182
+              ],
+              "text": "{settings.pad2}",
+              "size": 25,
+              "bold": true,
+              "color": "$textColor",
+              "when": "settings.pad2"
+            },
+            {
+              "op": "text",
+              "box": [
+                218,
+                245,
+                165,
+                182
+              ],
+              "text": "Empty",
+              "size": 20,
+              "bold": true,
+              "color": "#8594AC",
+              "unless": "settings.pad2"
+            },
+            {
+              "op": "rect",
+              "box": [
+                404,
+                35,
+                189,
+                448
+              ],
+              "color": "#222D42",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                416,
+                100,
+                28,
+                133
+              ],
+              "color": "$accent",
+              "radius": 7
+            },
+            {
+              "op": "text",
+              "box": [
+                416,
+                100,
+                28,
+                133
+              ],
+              "text": "03",
+              "size": 16,
+              "bold": true,
+              "color": "#121928",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                416,
+                245,
+                165,
+                182
+              ],
+              "text": "{settings.pad3}",
+              "size": 25,
+              "bold": true,
+              "color": "$textColor",
+              "when": "settings.pad3"
+            },
+            {
+              "op": "text",
+              "box": [
+                416,
+                245,
+                165,
+                182
+              ],
+              "text": "Empty",
+              "size": 20,
+              "bold": true,
+              "color": "#8594AC",
+              "unless": "settings.pad3"
+            },
+            {
+              "op": "rect",
+              "box": [
+                602,
+                35,
+                189,
+                448
+              ],
+              "color": "#222D42",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                614,
+                100,
+                28,
+                133
+              ],
+              "color": "$accent",
+              "radius": 7
+            },
+            {
+              "op": "text",
+              "box": [
+                614,
+                100,
+                28,
+                133
+              ],
+              "text": "04",
+              "size": 16,
+              "bold": true,
+              "color": "#121928",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                614,
+                245,
+                165,
+                182
+              ],
+              "text": "{settings.pad4}",
+              "size": 25,
+              "bold": true,
+              "color": "$textColor",
+              "when": "settings.pad4"
+            },
+            {
+              "op": "text",
+              "box": [
+                614,
+                245,
+                165,
+                182
+              ],
+              "text": "Empty",
+              "size": 20,
+              "bold": true,
+              "color": "#8594AC",
+              "unless": "settings.pad4"
+            },
+            {
+              "op": "rect",
+              "box": [
+                8,
+                515,
+                189,
+                448
+              ],
+              "color": "#222D42",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                20,
+                580,
+                28,
+                133
+              ],
+              "color": "#BCA6FF",
+              "radius": 7
+            },
+            {
+              "op": "text",
+              "box": [
+                20,
+                580,
+                28,
+                133
+              ],
+              "text": "05",
+              "size": 16,
+              "bold": true,
+              "color": "#121928",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                20,
+                725,
+                165,
+                182
+              ],
+              "text": "{settings.pad5}",
+              "size": 25,
+              "bold": true,
+              "color": "$textColor",
+              "when": "settings.pad5"
+            },
+            {
+              "op": "text",
+              "box": [
+                20,
+                725,
+                165,
+                182
+              ],
+              "text": "Empty",
+              "size": 20,
+              "bold": true,
+              "color": "#8594AC",
+              "unless": "settings.pad5"
+            },
+            {
+              "op": "rect",
+              "box": [
+                206,
+                515,
+                189,
+                448
+              ],
+              "color": "#222D42",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                218,
+                580,
+                28,
+                133
+              ],
+              "color": "#BCA6FF",
+              "radius": 7
+            },
+            {
+              "op": "text",
+              "box": [
+                218,
+                580,
+                28,
+                133
+              ],
+              "text": "06",
+              "size": 16,
+              "bold": true,
+              "color": "#121928",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                218,
+                725,
+                165,
+                182
+              ],
+              "text": "{settings.pad6}",
+              "size": 25,
+              "bold": true,
+              "color": "$textColor",
+              "when": "settings.pad6"
+            },
+            {
+              "op": "text",
+              "box": [
+                218,
+                725,
+                165,
+                182
+              ],
+              "text": "Empty",
+              "size": 20,
+              "bold": true,
+              "color": "#8594AC",
+              "unless": "settings.pad6"
+            },
+            {
+              "op": "rect",
+              "box": [
+                404,
+                515,
+                189,
+                448
+              ],
+              "color": "#222D42",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                416,
+                580,
+                28,
+                133
+              ],
+              "color": "#BCA6FF",
+              "radius": 7
+            },
+            {
+              "op": "text",
+              "box": [
+                416,
+                580,
+                28,
+                133
+              ],
+              "text": "07",
+              "size": 16,
+              "bold": true,
+              "color": "#121928",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                416,
+                725,
+                165,
+                182
+              ],
+              "text": "{settings.pad7}",
+              "size": 25,
+              "bold": true,
+              "color": "$textColor",
+              "when": "settings.pad7"
+            },
+            {
+              "op": "text",
+              "box": [
+                416,
+                725,
+                165,
+                182
+              ],
+              "text": "Empty",
+              "size": 20,
+              "bold": true,
+              "color": "#8594AC",
+              "unless": "settings.pad7"
+            },
+            {
+              "op": "rect",
+              "box": [
+                602,
+                515,
+                189,
+                448
+              ],
+              "color": "#222D42",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                614,
+                580,
+                28,
+                133
+              ],
+              "color": "#BCA6FF",
+              "radius": 7
+            },
+            {
+              "op": "text",
+              "box": [
+                614,
+                580,
+                28,
+                133
+              ],
+              "text": "08",
+              "size": 16,
+              "bold": true,
+              "color": "#121928",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                614,
+                725,
+                165,
+                182
+              ],
+              "text": "{settings.pad8}",
+              "size": 25,
+              "bold": true,
+              "color": "$textColor",
+              "when": "settings.pad8"
+            },
+            {
+              "op": "text",
+              "box": [
+                614,
+                725,
+                165,
+                182
+              ],
+              "text": "Empty",
+              "size": 20,
+              "bold": true,
+              "color": "#8594AC",
+              "unless": "settings.pad8"
+            },
+            {
+              "op": "rect",
+              "box": [
+                800,
+                35,
+                192,
+                448
+              ],
+              "color": "#223749",
+              "radius": 12
+            },
+            {
+              "op": "text",
+              "box": [
+                810,
+                86,
+                172,
+                140
+              ],
+              "text": "SOUNDBOARD",
+              "size": 17,
+              "bold": true,
+              "color": "$accent",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                810,
+                234,
+                172,
+                160
+              ],
+              "text": "VB-CABLE",
+              "size": 23,
+              "bold": true,
+              "color": "#F6FAFF",
+              "align": "center"
+            },
+            {
+              "op": "rect",
+              "box": [
+                800,
+                515,
+                192,
+                448
+              ],
+              "color": "#502A3A",
+              "radius": 12
+            },
+            {
+              "op": "rect",
+              "box": [
+                842,
+                687,
+                18,
+                108
+              ],
+              "color": "#FF91AA",
+              "radius": 4
+            },
+            {
+              "op": "text",
+              "box": [
+                874,
+                610,
+                100,
+                248
+              ],
+              "text": "Stop",
+              "size": 26,
+              "bold": true,
+              "color": "#FFB6C7"
+            }
+          ]
+        },
+        "program": {
+          "api": 1,
+          "pc": {
+            "audio": {
+              "slots": 5,
+              "clips": {
+                "pad1": [
+                  8,
+                  35,
+                  189,
+                  448
+                ],
+                "pad2": [
+                  206,
+                  35,
+                  189,
+                  448
+                ],
+                "pad3": [
+                  404,
+                  35,
+                  189,
+                  448
+                ],
+                "pad4": [
+                  602,
+                  35,
+                  189,
+                  448
+                ],
+                "pad5": [
+                  8,
+                  515,
+                  189,
+                  448
+                ],
+                "pad6": [
+                  206,
+                  515,
+                  189,
+                  448
+                ],
+                "pad7": [
+                  404,
+                  515,
+                  189,
+                  448
+                ],
+                "pad8": [
+                  602,
+                  515,
+                  189,
+                  448
+                ]
+              },
+              "stop": [
+                800,
+                515,
+                192,
+                448
+              ],
+              "microphone": "voice",
+              "output": "destination",
+              "monitor": "headphones",
+              "voiceGain": "micLevel",
+              "clipGain": "clipLevel"
+            }
+          }
+        },
+        "help": "Choose CABLE Input and up to eight MP3 clips under 3 MB, max 60 seconds each. Deploy and keep Studio connected. Use CABLE Output as your chat microphone. Tap to unfold, swipe down to close."
+      },
+      "background": "#101827",
+      "textColor": "#F6FAFF",
+      "accent": "#58E6C6"
+    }
+  ]
+}
