@@ -582,6 +582,41 @@
     },
     {
       "schemaVersion": 1,
+      "id": "qlerup.core.soundboard",
+      "name": "Soundboard",
+      "description": "Open eight MP3 pads across five CoreBAR slots. Mix clips with your voice through VB-CABLE and optionally hear them in your headphones.",
+      "version": "1.0.0",
+      "type": "corebar-widget",
+      "license": "Proprietary; unmodified official releases may be used",
+      "compatibility": {
+        "minStudioVersion": "0.52.97",
+        "hostApi": 1,
+        "models": [
+          "CB01"
+        ],
+        "abis": [
+          "armeabi-v7a"
+        ],
+        "lineosVersions": [
+          "1.0.9"
+        ]
+      },
+      "permissions": [],
+      "publisher": "qlerup",
+      "source": "https://github.com/qlerup/ultrabar-soundboard/blob/8a2752c540c6e32c1578f2e8f3b6c1c41506914f/widget.json",
+      "artifact": {
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.0/widget.json",
+        "size": 26373,
+        "sha256": "d368bacce5d550913c4e0a6a658d68fbded4cfa3b537a068524921878a71fa30"
+      },
+      "icon": {
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.0/icon.png",
+        "size": 1879,
+        "sha256": "dadadcf76f4ef7352a70229fa3e94fbcbdaf998491a0628730f669eccac343ba"
+      }
+    },
+    {
+      "schemaVersion": 1,
       "id": "studio.bambu",
       "name": "Bambu",
       "description": "Monitor Bambu prints on CoreBAR with live readings, completion and error notifications, and optional screen wake.",
