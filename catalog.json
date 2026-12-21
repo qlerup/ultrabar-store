@@ -584,12 +584,12 @@
       "schemaVersion": 1,
       "id": "qlerup.core.soundboard",
       "name": "Soundboard",
-      "description": "Open eight MP3 pads across five CoreBAR slots. Mix clips with your voice through VB-CABLE and optionally hear them in your headphones.",
-      "version": "1.0.0",
+      "description": "Open eight MP3 pads across five CoreBAR slots. Soundboard opens VB-CABLE setup on first Mixer use if the driver is missing on Windows. Mix voice and clips with optional headphone monitoring.",
+      "version": "1.0.1",
       "type": "corebar-widget",
       "license": "Proprietary; unmodified official releases may be used",
       "compatibility": {
-        "minStudioVersion": "0.52.97",
+        "minStudioVersion": "0.52.99",
         "hostApi": 1,
         "models": [
           "CB01"
@@ -603,14 +603,14 @@
       },
       "permissions": [],
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-soundboard/blob/8a2752c540c6e32c1578f2e8f3b6c1c41506914f/widget.json",
+      "source": "https://github.com/qlerup/ultrabar-soundboard/blob/e51cc08eb470dbd7a180a1d135b51793da0c3d53/widget.json",
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.0/widget.json",
-        "size": 26373,
-        "sha256": "d368bacce5d550913c4e0a6a658d68fbded4cfa3b537a068524921878a71fa30"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.1/widget.json",
+        "size": 27167,
+        "sha256": "7d5b6682b37389ea51f15d74b8ddda1ee496eebec9d7701a73521c66309d6eb0"
       },
       "icon": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.0/icon.png",
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.1/icon.png",
         "size": 1879,
         "sha256": "dadadcf76f4ef7352a70229fa3e94fbcbdaf998491a0628730f669eccac343ba"
       }
