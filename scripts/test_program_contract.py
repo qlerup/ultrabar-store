@@ -20,6 +20,27 @@ class SubmissionProgramTests(unittest.TestCase):
             program=dict(api=1,pc=dict(album=dict(fit='cover',order='listed',removeLabel='Remove')),
                          core=dict(sequence=dict(intervalSeconds=5,effect='cut',effects=dict(cut=None)))))
 
+    def test_audio_scope(self):
+        audio = dict(slots=5, clips={'one':[0,0,500,1000]}, stop=[500,0,500,1000],
+                     microphone='mic', monitor='listen', output='out', voiceGain='voice', clipGain='gain')
+        fields = [dict(key=k,label=k,type='string',default='',maxLength=128)
+                  for k in ('one','mic','listen','out')]
+        fields += [dict(key=k,label=k,type='integer',default=50,min=0,max=100,step=1)
+                   for k in ('voice','gain')]
+        panel = dict(api=2,settings=dict(api=1,fields=fields),layout=dict(expanded=[]),
+                     program=dict(api=1,pc=dict(audio=audio)))
+        program_contract.validate(panel,'scene')
+        with self.assertRaises(ValueError):
+            program_contract.require_version([dict(studio=panel)],(0,52,96))
+        for change in (dict(slots=6),dict(output='mic'),dict(command='bad'),dict(stop=[900,0,200,100])):
+            with self.assertRaises(ValueError):
+                bad = copy.deepcopy(panel)
+                bad['program']['pc']['audio'].update(change)
+                program_contract.validate(bad,'scene')
+        fields[1]['default']='preset'
+        with self.assertRaises(ValueError):
+            program_contract.validate(panel,'scene')
+
     def test_host_version_and_tracks(self):
         widget = dict(id='test',kind='slideshow',name='Album',studio=self.panel)
         data = dict(widgetApi=1,runtime='studio-native-v1',widgets=[widget])

@@ -51,6 +51,7 @@
             "values": {
               "type": "array"
             },
+            "audio": {"type": "object"},
             "album": {
               "type": "object"
             },
