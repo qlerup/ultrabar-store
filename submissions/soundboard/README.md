@@ -2,14 +2,14 @@
 
 Tap the compact card to open eight named pads across five CoreBAR slots. Tap a pad to start or replace a clip. Stop ends the clip and keeps your microphone live. Swipe down to fold the card.
 
-![Expanded layout with example labels](https://raw.githubusercontent.com/qlerup/ultrabar-soundboard/v1.0.0/preview.png)
+![Expanded layout with example labels](https://raw.githubusercontent.com/qlerup/ultrabar-soundboard/v1.0.1/preview.png)
 
 ## Setup
 
-1. Use [Studio 0.52.97 or later](https://github.com/qlerup/ultrabar-studio/releases) with a root-enabled CB01 running LineOS 1.0.9. On Windows install [VB-CABLE](https://vb-audio.com/Cable/) separately and restart Windows before starting Studio. Leave your normal Windows playback device on your headphones.
-2. Install Soundboard from the Store. For early testing, extract Soundboard-1.0.0.zip and use **Install from folder** in Studio. Local and Store packages have separate identities.
+1. Use [Studio 0.52.99 or later](https://github.com/qlerup/ultrabar-studio/releases) with a root-enabled CB01 running LineOS 1.0.9. On Windows, the first time you open Mixer without CABLE Input, Soundboard requests the official [VB-CABLE](https://vb-audio.com/Cable/) setup from VB-Audio. This driver is donationware. Studio verifies the download and asks Windows to open the installer. Approve the Windows administrator prompt, click **Install Driver** and restart Windows. If you cancel, use **Open VB-CABLE setup** to retry. If offered driver removal, cancel and check Windows audio devices. Leave your normal Windows playback device on your headphones.
+2. Install Soundboard from the Store. For early testing, extract Soundboard-1.0.1.zip and use **Install from folder** in Studio. Local and Store packages have separate identities.
 3. Drag Soundboard onto CoreBAR and select it. Under **Mixer**, choose **CABLE Input** as the destination and optionally select your physical microphone. Choose your headphones to hear clips locally without voice monitoring. On Ubuntu use a configured virtual sink and its monitor source instead of VB-CABLE.
-4. Under **MP3 clips**, choose up to eight files, each up to 3 MB and 60 seconds. [Download the synthetic Big Burp sample](https://github.com/qlerup/ultrabar-soundboard/releases/download/v1.0.0/Big-Burp.mp3) for an optional test. Use **Colors** to customize the card. Save and Deploy.
+4. Under **MP3 clips**, choose up to eight files, each up to 3 MB and 60 seconds. [Download the synthetic Big Burp sample](https://github.com/qlerup/ultrabar-soundboard/releases/download/v1.0.1/Big-Burp.mp3) for an optional test. Use **Colors** to customize the card. Save and Deploy.
 5. Keep Studio connected. In your chat program select **CABLE Output** as microphone. Start at low clip volume. Speech filters, automatic gain and push-to-talk may affect what others hear.
 
 ## Privacy and removal
@@ -20,6 +20,6 @@ Studio stores imported copies in its local audio directory. The profile includes
 
 ## Source and verification
 
-Run python layout.py to regenerate widget.json. Run python preview.py with Pillow and the Studio workspace on PYTHONPATH to validate and render the artwork. Studio owns the generic audio implementation and offline tests in workspace/test_audio.py. The widget defines the controls, settings, gains, colors, hit regions and layout. The sample is synthetic and separate from the widget.
+Run python layout.py to regenerate widget.json. Run python preview.py with Pillow and the Studio workspace on PYTHONPATH to validate and render the artwork. Studio owns the generic audio implementation and offline tests in workspace/test_audio.py. The widget declares the driver provider, automatic first-open policy, retry action and instructions in program.pc.audio.setup. No driver is bundled. The widget defines the controls, settings, gains, colors, hit regions and layout. The sample is synthetic and separate from the widget.
 
 The package was checked with the Studio renderer and simulated audio devices. Physical Core, VB-CABLE and chat playback remain unverified.
