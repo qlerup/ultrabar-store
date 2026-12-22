@@ -1,88 +1,88 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1797897403,
+  "generatedAt": 1797899347,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-flip-clock-hd-1.2.3/app.apk",
-      "downloads": 67,
+      "downloads": 71,
       "issues": 0,
       "stale": false
     },
     "qlerup.core.game-helper": {
       "repository": "https://github.com/qlerup/ultrabar-game-helper",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-game-helper-1.1.0/app.apk",
-      "downloads": 18,
+      "downloads": 22,
       "issues": 0,
       "stale": false
     },
     "qlerup.core.github-repos": {
       "repository": "https://github.com/qlerup/ultrabar-github",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-github-repos-1.4.1/widget.json",
-      "downloads": 35,
+      "downloads": 39,
       "issues": 0,
       "stale": false
     },
     "qlerup.core.pc-standby": {
       "repository": "https://github.com/qlerup/ultrabar-core-standby",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-pc-standby-1.2.0/app.apk",
-      "downloads": 16,
+      "downloads": 20,
       "issues": 0,
       "stale": false
     },
     "qlerup.core.soundboard": {
       "repository": "https://github.com/qlerup/ultrabar-soundboard",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.1/widget.json",
-      "downloads": 0,
+      "downloads": 4,
       "issues": 0,
       "stale": false
     },
     "studio.bambu": {
       "repository": "https://github.com/qlerup/ultrabar-bambu",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-bambu-2.9.0/widget.json",
-      "downloads": 20,
+      "downloads": 24,
       "issues": 0,
       "stale": false
     },
     "studio.clock.widget": {
       "repository": "https://github.com/qlerup/studio-clock-widget",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-clock-widget-1.4.1/widget.json",
-      "downloads": 206,
+      "downloads": 210,
       "issues": 0,
       "stale": false
     },
     "studio.drive.widget": {
       "repository": "https://github.com/qlerup/studio-drive-usage",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.4.0/widget.json",
-      "downloads": 24,
+      "downloads": 28,
       "issues": 0,
       "stale": false
     },
     "studio.home-assistant": {
       "repository": "https://github.com/qlerup/Home-Assistent-Sync",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.2.0/widget.json",
-      "downloads": 27,
+      "downloads": 31,
       "issues": 0,
       "stale": false
     },
     "studio.photo.slideshow": {
       "repository": "https://github.com/qlerup/ultrabar-photo-slideshow",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-photo-slideshow-1.1.0/widget.json",
-      "downloads": 29,
+      "downloads": 33,
       "issues": 0,
       "stale": false
     },
     "studio.system.widget": {
       "repository": "https://github.com/qlerup/studio-system-monitor",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.4.0/widget.json",
-      "downloads": 22,
+      "downloads": 26,
       "issues": 0,
       "stale": false
     },
     "studio.vivo.screensync": {
       "repository": "https://github.com/qlerup/vivo-screen-sync",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-vivo-screen-sync-1.1.1/app.apk",
-      "downloads": 11,
+      "downloads": 15,
       "issues": 0,
       "stale": false
     }
