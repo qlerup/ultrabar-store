@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798122720,
+  "generatedAt": 1798123808,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
@@ -19,7 +19,7 @@
     "qlerup.core.github-repos": {
       "repository": "https://github.com/qlerup/ultrabar-github",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-github-repos-1.4.1/widget.json",
-      "downloads": 39,
+      "downloads": 40,
       "issues": 0,
       "stale": false
     },
@@ -33,49 +33,49 @@
     "qlerup.core.soundboard": {
       "repository": "https://github.com/qlerup/ultrabar-soundboard",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.1/widget.json",
-      "downloads": 4,
+      "downloads": 5,
       "issues": 0,
       "stale": false
     },
     "studio.bambu": {
       "repository": "https://github.com/qlerup/ultrabar-bambu",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-bambu-2.9.0/widget.json",
-      "downloads": 24,
+      "downloads": 25,
       "issues": 0,
       "stale": false
     },
     "studio.clock.widget": {
       "repository": "https://github.com/qlerup/studio-clock-widget",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-clock-widget-1.4.1/widget.json",
-      "downloads": 210,
+      "downloads": 211,
       "issues": 0,
       "stale": false
     },
     "studio.drive.widget": {
       "repository": "https://github.com/qlerup/studio-drive-usage",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-drive-widget-1.4.0/widget.json",
-      "downloads": 28,
+      "downloads": 29,
       "issues": 0,
       "stale": false
     },
     "studio.home-assistant": {
       "repository": "https://github.com/qlerup/Home-Assistent-Sync",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-home-assistant-1.2.0/widget.json",
-      "downloads": 31,
+      "downloads": 32,
       "issues": 0,
       "stale": false
     },
     "studio.photo.slideshow": {
       "repository": "https://github.com/qlerup/ultrabar-photo-slideshow",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-photo-slideshow-1.1.0/widget.json",
-      "downloads": 33,
+      "downloads": 34,
       "issues": 0,
       "stale": false
     },
     "studio.system.widget": {
       "repository": "https://github.com/qlerup/studio-system-monitor",
       "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-studio-system-monitor-1.4.0/widget.json",
-      "downloads": 26,
+      "downloads": 27,
       "issues": 0,
       "stale": false
     },
