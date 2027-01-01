@@ -50,6 +50,16 @@ class SubmissionProgramTests(unittest.TestCase):
             nav['swipe'] = value
             with self.assertRaises(ValueError):
                 program_contract.validate(panel, 'scene')
+        del nav['swipe']
+        style = dict(color='#58E6C6', opacity=35, radius=12)
+        nav['progress'] = style
+        program_contract.validate(panel, 'scene')
+        with self.assertRaises(ValueError):
+            program_contract.require_version([dict(studio=panel)], (0,53,2))
+        for bad in (dict(color='red'), dict(radius=-1), dict(opacity=100), dict(opacity=True)):
+            nav['progress'] = dict(style, **bad)
+            with self.assertRaises(ValueError):
+                program_contract.validate(panel, 'scene')
         del audio['library']
         audio['setup'] = dict(provider='vb-cable-46',trigger='firstOpen',
                               missing='Missing',retry='Open',starting='Checking',
