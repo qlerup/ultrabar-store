@@ -1132,6 +1132,7 @@
                 343
               ],
               "library": {
+                "swipe": true,
                 "home": [
                   800,
                   35,
@@ -1169,7 +1170,7 @@
             }
           }
         },
-        "help": "Choose a folder in Sounds. Drag MP3 or WAV files (max 60 seconds each) to the card. Organize groups and pages in the expanded board. Deploy and keep Studio connected. Use CABLE Output as your chat microphone. Tap to unfold, swipe down to close."
+        "help": "Choose a folder in Sounds. Drag MP3 or WAV files (max 60 seconds each) to the card. Organize groups and pages in the expanded board. Deploy and keep Studio connected. Use CABLE Output as your chat microphone. Swipe left or right for pages, down to close."
       },
       "background": "#101827",
       "textColor": "#F6FAFF",
