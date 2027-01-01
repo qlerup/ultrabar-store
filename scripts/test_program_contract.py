@@ -37,6 +37,20 @@ class SubmissionProgramTests(unittest.TestCase):
                 bad = copy.deepcopy(panel)
                 bad['program']['pc']['audio'].update(change)
                 program_contract.validate(bad,'scene')
+        nav = dict(previous=[0,0,100,100], next=[100,0,100,100], home=[200,0,100,100])
+        audio['library'] = nav
+        program_contract.require_version([dict(studio=panel)], (0,53,0))
+        for value in (True, False):
+            nav['swipe'] = value
+            program_contract.validate(panel, 'scene')
+            program_contract.require_version([dict(studio=panel)], (0,53,3))
+            with self.assertRaises(ValueError):
+                program_contract.require_version([dict(studio=panel)], (0,53,2))
+        for value in (1, 0, 'true', None):
+            nav['swipe'] = value
+            with self.assertRaises(ValueError):
+                program_contract.validate(panel, 'scene')
+        del audio['library']
         audio['setup'] = dict(provider='vb-cable-46',trigger='firstOpen',
                               missing='Missing',retry='Open',starting='Checking',
                               opened='Setup opened',ready='Ready',linux='Sink')
