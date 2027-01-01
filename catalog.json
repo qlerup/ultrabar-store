@@ -584,12 +584,12 @@
       "schemaVersion": 1,
       "id": "qlerup.core.soundboard",
       "name": "Soundboard",
-      "description": "Drag local MP3 and WAV files into named groups. Browse eight pads per page on Core and mix clips with your microphone on the PC. Offers VB-CABLE setup on Windows.",
-      "version": "1.1.0",
+      "description": "Drag local MP3 and WAV files into named groups. Swipe through pages on Core and follow playback across the active pad. Mix short or long tracks with your microphone. Offers VB-CABLE setup on Windows.",
+      "version": "1.1.1",
       "type": "corebar-widget",
       "license": "Proprietary; unmodified official releases may be used",
       "compatibility": {
-        "minStudioVersion": "0.53.0",
+        "minStudioVersion": "0.53.3",
         "hostApi": 1,
         "models": [
           "CB01"
@@ -603,14 +603,14 @@
       },
       "permissions": [],
       "publisher": "qlerup",
-      "source": "https://github.com/qlerup/ultrabar-soundboard/blob/69ed415c84ee5ade944e2c7580e6cb101f98f53b/widget.json",
+      "source": "https://github.com/qlerup/ultrabar-soundboard/blob/318bd3eb1859c1419081a0d425547b4fdc4d8045/widget.json",
       "artifact": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.1.0/widget.json",
-        "size": 28648,
-        "sha256": "d7d1fa4d373cefad22a1e6d39a8d5c77853ce438023f024d23d8bfa53223e8ef"
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.1.1-r2/widget.json",
+        "size": 28860,
+        "sha256": "1a13e98ebd6dd16481ac01cb08adb1737ed5ae4d3cf3782e730b74269a38f201"
       },
       "icon": {
-        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.1.0/icon.png",
+        "url": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.1.1-r2/icon.png",
         "size": 1879,
         "sha256": "dadadcf76f4ef7352a70229fa3e94fbcbdaf998491a0628730f669eccac343ba"
       }
