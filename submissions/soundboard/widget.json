@@ -139,7 +139,7 @@
             },
             {
               "id": "sounds",
-              "label": "MP3 clips",
+              "label": "Sounds",
               "fields": [
                 "pad1",
                 "pad2",
@@ -960,7 +960,7 @@
                 800,
                 35,
                 192,
-                448
+                270
               ],
               "color": "#223749",
               "radius": 12
@@ -968,13 +968,13 @@
             {
               "op": "text",
               "box": [
-                810,
-                86,
-                172,
-                140
+                806,
+                45,
+                180,
+                118
               ],
-              "text": "SOUNDBOARD",
-              "size": 17,
+              "text": "{settings.audioGroup}",
+              "size": 18,
               "bold": true,
               "color": "$accent",
               "align": "center"
@@ -982,13 +982,13 @@
             {
               "op": "text",
               "box": [
-                810,
-                234,
-                172,
-                160
+                806,
+                167,
+                180,
+                110
               ],
-              "text": "VB-CABLE",
-              "size": 23,
+              "text": "Home  {settings.audioPage}",
+              "size": 16,
               "bold": true,
               "color": "#F6FAFF",
               "align": "center"
@@ -997,36 +997,76 @@
               "op": "rect",
               "box": [
                 800,
-                515,
-                192,
-                448
+                330,
+                92,
+                265
               ],
-              "color": "#502A3A",
+              "color": "#303D59",
               "radius": 12
             },
             {
               "op": "rect",
               "box": [
-                842,
-                687,
-                18,
-                108
+                900,
+                330,
+                92,
+                265
               ],
-              "color": "#FF91AA",
-              "radius": 4
+              "color": "#303D59",
+              "radius": 12
             },
             {
               "op": "text",
               "box": [
-                874,
-                610,
-                100,
-                248
+                800,
+                330,
+                92,
+                265
+              ],
+              "text": "Prev",
+              "size": 21,
+              "bold": true,
+              "color": "#F6FAFF",
+              "align": "center"
+            },
+            {
+              "op": "text",
+              "box": [
+                900,
+                330,
+                92,
+                265
+              ],
+              "text": "Next",
+              "size": 21,
+              "bold": true,
+              "color": "#F6FAFF",
+              "align": "center"
+            },
+            {
+              "op": "rect",
+              "box": [
+                800,
+                620,
+                192,
+                343
+              ],
+              "color": "#502A3A",
+              "radius": 12
+            },
+            {
+              "op": "text",
+              "box": [
+                800,
+                620,
+                192,
+                343
               ],
               "text": "Stop",
               "size": 26,
               "bold": true,
-              "color": "#FFB6C7"
+              "color": "#FFB6C7",
+              "align": "center"
             }
           ]
         },
@@ -1087,10 +1127,30 @@
               },
               "stop": [
                 800,
-                515,
+                620,
                 192,
-                448
+                343
               ],
+              "library": {
+                "home": [
+                  800,
+                  35,
+                  192,
+                  270
+                ],
+                "previous": [
+                  800,
+                  330,
+                  92,
+                  265
+                ],
+                "next": [
+                  900,
+                  330,
+                  92,
+                  265
+                ]
+              },
               "microphone": "voice",
               "output": "destination",
               "monitor": "headphones",
@@ -1109,7 +1169,7 @@
             }
           }
         },
-        "help": "Choose up to eight MP3 clips under 3 MB, max 60 seconds each. Deploy and keep Studio connected. Use CABLE Output as your chat microphone. Tap to unfold, swipe down to close."
+        "help": "Choose a folder in Sounds. Drag MP3 or WAV files (max 60 seconds each) to the card. Organize groups and pages in the expanded board. Deploy and keep Studio connected. Use CABLE Output as your chat microphone. Tap to unfold, swipe down to close."
       },
       "background": "#101827",
       "textColor": "#F6FAFF",
