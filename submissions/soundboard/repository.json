@@ -1,6 +1,6 @@
 {
   "repository": "qlerup/ultrabar-soundboard",
-  "commit": "69ed415c84ee5ade944e2c7580e6cb101f98f53b",
-  "release": "v1.1.0",
+  "commit": "318bd3eb1859c1419081a0d425547b4fdc4d8045",
+  "release": "v1.1.1",
   "type": "corebar-widget"
 }
