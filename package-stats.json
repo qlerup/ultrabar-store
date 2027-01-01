@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": 1798814501,
+  "generatedAt": 1798814750,
   "packages": {
     "qlerup.core.flip-clock-hd": {
       "repository": "https://github.com/qlerup/ultrabar-flip-clock-hd",
@@ -32,8 +32,8 @@
     },
     "qlerup.core.soundboard": {
       "repository": "https://github.com/qlerup/ultrabar-soundboard",
-      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.0.1/widget.json",
-      "downloads": 8,
+      "artifact": "https://github.com/qlerup/ultrabar-store/releases/download/review-soundboard-1.1.0/widget.json",
+      "downloads": 0,
       "issues": 0,
       "stale": false
     },
